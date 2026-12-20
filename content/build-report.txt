@@ -1,0 +1,2713 @@
+# problems
+
+# level lowered by frequency
+интересоваться: B1 -> A2 (frequency rank 661)
+иметь: B1 -> A2 (frequency rank 14)
+появляться: B1 -> A2 (frequency rank 182)
+бросать: B1 -> A2 (frequency rank 348)
+единственный: B1 -> A2 (frequency rank 65)
+соглашаться: B1 -> A2 (frequency rank 802)
+спорить: B1 -> A2 (frequency rank 436)
+шутить: B1 -> A2 (frequency rank 557)
+целовать: B1 -> A2 (frequency rank 830)
+снимать: B1 -> A2 (frequency rank 259)
+строить: B1 -> A2 (frequency rank 366)
+расти: B1 -> A2 (frequency rank 369)
+резать: B1 -> A2 (frequency rank 843)
+прощать: B1 -> A2 (frequency rank 629)
+благодарить: B1 -> A2 (frequency rank 824)
+твёрдый: B1 -> A2 (frequency rank 251)
+глубокий: B1 -> A2 (frequency rank 127)
+узкий: B1 -> A2 (frequency rank 160)
+горький: B1 -> A2 (frequency rank 290)
+кислый: B1 -> A2 (frequency rank 896)
+ленивый: B1 -> A2 (frequency rank 881)
+смелый: B1 -> A2 (frequency rank 374)
+честный: B1 -> A2 (frequency rank 997)
+нервный: B1 -> A2 (frequency rank 245)
+невозможный: B1 -> A2 (frequency rank 628)
+необходимый: B1 -> A2 (frequency rank 69)
+особенный: B1 -> A2 (frequency rank 268)
+современный: B1 -> A2 (frequency rank 140)
+безопасный: B1 -> A2 (frequency rank 852)
+представлять: B1 -> A2 (frequency rank 130)
+существовать: B1 -> A2 (frequency rank 132)
+умирать: B1 -> A2 (frequency rank 447)
+хватать: B1 -> A2 (frequency rank 146)
+требовать: B1 -> A2 (frequency rank 154)
+использовать: B1 -> A2 (frequency rank 183)
+позволять: B1 -> A2 (frequency rank 265)
+отказываться: B1 -> A2 (frequency rank 608)
+переставать: B1 -> A2 (frequency rank 911)
+создавать: B1 -> A2 (frequency rank 465)
+исчезать: B1 -> A2 (frequency rank 541)
+спасать: B1 -> A2 (frequency rank 784)
+душа: B1 -> A2 (frequency rank 57)
+смерть: B1 -> A2 (frequency rank 83)
+чувство: B1 -> A2 (frequency rank 119)
+причина: B1 -> A2 (frequency rank 166)
+страх: B1 -> A2 (frequency rank 168)
+результат: B1 -> A2 (frequency rank 176)
+цель: B1 -> A2 (frequency rank 178)
+решение: B1 -> A2 (frequency rank 188)
+память: B1 -> A2 (frequency rank 198)
+счастье: B1 -> A2 (frequency rank 202)
+будущее: B1 -> A2 (frequency rank 207)
+ум: B1 -> A2 (frequency rank 209)
+интерес: B1 -> A2 (frequency rank 218)
+закон: B1 -> A2 (frequency rank 140)
+общество: B2 -> A2 (frequency rank 131)
+народ: B1 -> A2 (frequency rank 61)
+власть: B2 -> A2 (frequency rank 84)
+порядок: B1 -> A2 (frequency rank 120)
+возможность: B1 -> A2 (frequency rank 123)
+смысл: B1 -> A2 (frequency rank 130)
+век: B1 -> A2 (frequency rank 153)
+герой: B1 -> A2 (frequency rank 199)
+враг: B1 -> A2 (frequency rank 201)
+губа: B1 -> A2 (frequency rank 135)
+кольцо: B1 -> A2 (frequency rank 779)
+вести: B1 -> A2 (frequency rank 62)
+сообщать: B1 -> A2 (frequency rank 502)
+доставать: B1 -> A2 (frequency rank 752)
+ожидать: B1 -> A2 (frequency rank 181)
+служить: B1 -> A2 (frequency rank 186)
+висеть: B1 -> A2 (frequency rank 197)
+относиться: B1 -> A2 (frequency rank 206)
+удивляться: B1 -> A2 (frequency rank 459)
+двигаться: B1 -> A2 (frequency rank 215)
+напоминать: B1 -> A2 (frequency rank 241)
+дышать: B1 -> A2 (frequency rank 293)
+общий: B1 -> A2 (frequency rank 33)
+ранний: B1 -> A2 (frequency rank 38)
+живой: B1 -> A2 (frequency rank 43)
+великий: B1 -> A2 (frequency rank 48)
+личный: B1 -> A2 (frequency rank 52)
+основной: B1 -> A2 (frequency rank 73)
+бывший: B1 -> A2 (frequency rank 74)
+чужой: B1 -> A2 (frequency rank 86)
+золотой: B1 -> A2 (frequency rank 101)
+частый: B1 -> A2 (frequency rank 110)
+поздний: B1 -> A2 (frequency rank 111)
+уверенный: B1 -> A2 (frequency rank 113)
+серьёзный: B1 -> A2 (frequency rank 122)
+слабый: B1 -> A2 (frequency rank 132)
+точный: B1 -> A2 (frequency rank 167)
+редкий: B1 -> A2 (frequency rank 175)
+яркий: B1 -> A2 (frequency rank 193)
+внутри: B1 -> A2 (frequency rank 240)
+вокруг: B1 -> A2 (frequency rank 120)
+мимо: B1 -> A2 (frequency rank 169)
+впервые: B1 -> A2 (frequency rank 191)
+достаточно: B1 -> A2 (frequency rank 181)
+особенно: B1 -> A2 (frequency rank 126)
+совершенно: B1 -> A2 (frequency rank 114)
+действительно: B1 -> A2 (frequency rank 130)
+невозможно: B1 -> A2 (frequency rank 202)
+вообще: B1 -> A2 (frequency rank 95)
+однако: B1 -> A2 (frequency rank 90)
+будто: B1 -> A2 (frequency rank 93)
+именно: B1 -> A2 (frequency rank 94)
+чуть: B1 -> A2 (frequency rank 99)
+хоть: B1 -> A2 (frequency rank 101)
+словно: B2 -> A2 (frequency rank 103)
+среди: B1 -> A2 (frequency rank 117)
+также: B1 -> A2 (frequency rank 118)
+затем: B1 -> A2 (frequency rank 122)
+оба: B1 -> A2 (frequency rank 123)
+вроде: B1 -> A2 (frequency rank 127)
+против: B1 -> A2 (frequency rank 139)
+иначе: B1 -> A2 (frequency rank 164)
+прежде: B1 -> A2 (frequency rank 166)
+кстати: B1 -> A2 (frequency rank 171)
+вместо: B1 -> A2 (frequency rank 172)
+возможно: B1 -> A2 (frequency rank 170)
+столько: B1 -> A2 (frequency rank 182)
+неожиданно: B1 -> A2 (frequency rank 188)
+сильно: B1 -> A2 (frequency rank 192)
+вид: B1 -> A2 (frequency rank 36)
+взгляд: B1 -> A2 (frequency rank 62)
+старик: B1 -> A2 (frequency rank 82)
+отношение: B1 -> A2 (frequency rank 88)
+система: B1 -> A2 (frequency rank 94)
+хозяин: B1 -> A2 (frequency rank 102)
+движение: B1 -> A2 (frequency rank 124)
+огонь: B1 -> A2 (frequency rank 127)
+форма: B1 -> A2 (frequency rank 139)
+связь: B1 -> A2 (frequency rank 149)
+судьба: B1 -> A2 (frequency rank 163)
+речь: B1 -> A2 (frequency rank 165)
+автор: B1 -> A2 (frequency rank 216)
+качество: B1 -> A2 (frequency rank 224)
+сумма: B1 -> A2 (frequency rank 725)
+тишина: B1 -> A2 (frequency rank 369)
+шум: B1 -> A2 (frequency rank 432)
+запах: B1 -> A2 (frequency rank 277)
+состояние: B1 -> A2 (frequency rank 142)
+средство: B1 -> A2 (frequency rank 155)
+действие: B1 -> A2 (frequency rank 156)
+государство: B2 -> A2 (frequency rank 158)
+глава: B1 -> A2 (frequency rank 159)
+след: B1 -> A2 (frequency rank 187)
+условие: B1 -> A2 (frequency rank 190)
+служба: B1 -> A2 (frequency rank 195)
+процесс: B2 -> A2 (frequency rank 196)
+кабинет: B1 -> A2 (frequency rank 210)
+грудь: B1 -> A2 (frequency rank 132)
+оказываться: B1 -> A2 (frequency rank 158)
+бывать: B1 -> A2 (frequency rank 49)
+попадать: B1 -> A2 (frequency rank 533)
+удаваться: B1 -> A2 (frequency rank 548)
+приходиться: B1 -> A2 (frequency rank 151)
+произносить: B1 -> A2 (frequency rank 587)
+приводить: B1 -> A2 (frequency rank 438)
+вызывать: B1 -> A2 (frequency rank 189)
+отдавать: B1 -> A2 (frequency rank 385)
+кивать: B1 -> A2 (frequency rank 745)
+получаться: B1 -> A2 (frequency rank 225)
+касаться: B1 -> A2 (frequency rank 231)
+заставлять: B1 -> A2 (frequency rank 449)
+отправляться: B1 -> A2 (frequency rank 851)
+обращаться: B1 -> A2 (frequency rank 273)
+следить: B1 -> A2 (frequency rank 261)
+пользоваться: B1 -> A2 (frequency rank 274)
+жаловаться: B1 -> A2 (frequency rank 516)
+печь: B1 -> A2 (frequency rank 655)
+ловить: B1 -> A2 (frequency rank 458)
+радоваться: B1 -> A2 (frequency rank 463)
+беспокоиться: B1 -> A2 (frequency rank 636)
+сердиться: B1 -> A2 (frequency rank 907)
+обижаться: B1 -> A2 (frequency rank 900)
+ругаться: B1 -> A2 (frequency rank 798)
+звучать: B1 -> A2 (frequency rank 383)
+наблюдать: B1 -> A2 (frequency rank 280)
+некоторый: B1 -> A2 (frequency rank 25)
+далёкий: B1 -> A2 (frequency rank 26)
+худой: B1 -> A2 (frequency rank 85)
+всякий: B1 -> A2 (frequency rank 92)
+крупный: B1 -> A2 (frequency rank 95)
+железный: B1 -> A2 (frequency rank 105)
+остальной: B1 -> A2 (frequency rank 106)
+неизвестный: B1 -> A2 (frequency rank 114)
+верный: B1 -> A2 (frequency rank 117)
+долгий: B1 -> A2 (frequency rank 125)
+мелкий: B1 -> A2 (frequency rank 134)
+средний: B1 -> A2 (frequency rank 139)
+прямой: B1 -> A2 (frequency rank 145)
+ночной: B1 -> A2 (frequency rank 146)
+виноватый: B1 -> A2 (frequency rank 162)
+крепкий: B1 -> A2 (frequency rank 174)
+городской: B1 -> A2 (frequency rank 177)
+внутренний: B2 -> A2 (frequency rank 116)
+западный: B1 -> A2 (frequency rank 154)
+восточный: B1 -> A2 (frequency rank 281)
+специальный: B1 -> A2 (frequency rank 166)
+различный: B2 -> A2 (frequency rank 170)
+отдельный: B1 -> A2 (frequency rank 181)
+деревянный: B1 -> A2 (frequency rank 187)
+лишний: B1 -> A2 (frequency rank 188)
+ближайший: B1 -> A2 (frequency rank 192)
+соседний: B1 -> A2 (frequency rank 195)
+возможный: B1 -> A2 (frequency rank 198)
+жёсткий: B1 -> A2 (frequency rank 319)
+вредный: B1 -> A2 (frequency rank 729)
+журналист: B1 -> A2 (frequency rank 622)
+родственник: B1 -> A2 (frequency rank 595)
+потолок: B1 -> A2 (frequency rank 564)
+крыша: B1 -> A2 (frequency rank 334)
+кожа: B1 -> A2 (frequency rank 302)
+ремень: B1 -> A2 (frequency rank 916)
+ведро: B1 -> A2 (frequency rank 892)
+болезнь: B1 -> A2 (frequency rank 310)
+рана: B1 -> A2 (frequency rank 850)
+туман: B1 -> A2 (frequency rank 579)
+тень: B1 -> A2 (frequency rank 322)
+гнев: B2 -> B1 (frequency rank 1375)
+надежда: B1 -> A2 (frequency rank 248)
+ненависть: B2 -> B1 (frequency rank 1030)
+удивление: B1 -> A2 (frequency rank 630)
+обида: B1 -> A2 (frequency rank 885)
+зависть: B2 -> B1 (frequency rank 1624)
+ревность: B2 -> B1 (frequency rank 2883)
+тоска: B2 -> A2 (frequency rank 777)
+покой: B1 -> A2 (frequency rank 547)
+волнение: B1 -> A2 (frequency rank 980)
+победа: B1 -> A2 (frequency rank 454)
+поражение: B1 -> A2 (frequency rank 906)
+палатка: B1 -> A2 (frequency rank 592)
+охота: B1 -> A2 (frequency rank 688)
+долг: B1 -> A2 (frequency rank 539)
+налог: B2 -> B1 (frequency rank 1338)
+советовать: B1 -> A2 (frequency rank 820)
+ругать: B1 -> A2 (frequency rank 962)
+врать: B1 -> A2 (frequency rank 394)
+сомневаться: B1 -> A2 (frequency rank 460)
+гордиться: B1 -> A2 (frequency rank 782)
+стесняться: B1 -> A2 (frequency rank 864)
+терпеть: B1 -> A2 (frequency rank 404)
+тянуть: B1 -> A2 (frequency rank 312)
+рвать: B1 -> A2 (frequency rank 762)
+сеть: B1 -> A2 (frequency rank 726)
+договор: B1 -> A2 (frequency rank 912)
+опыт: B1 -> A2 (frequency rank 294)
+должность: B2 -> A2 (frequency rank 627)
+фирма: B1 -> A2 (frequency rank 395)
+задача: B1 -> A2 (frequency rank 351)
+срок: B1 -> A2 (frequency rank 385)
+жадный: B1 -> A2 (frequency rank 946)
+хитрый: B1 -> A2 (frequency rank 457)
+грубый: B1 -> A2 (frequency rank 320)
+трусливый: B2 -> B1 (frequency rank 1391)
+стройный: B1 -> A2 (frequency rank 555)
+несчастный: B1 -> A2 (frequency rank 264)
+одинокий: B1 -> A2 (frequency rank 302)
+пьяный: B1 -> A2 (frequency rank 212)
+трезвый: B2 -> A2 (frequency rank 676)
+тупой: B1 -> A2 (frequency rank 480)
+гладкий: B1 -> A2 (frequency rank 539)
+упрямый: B1 -> A2 (frequency rank 940)
+скромный: B1 -> A2 (frequency rank 339)
+надёжный: B1 -> A2 (frequency rank 420)
+воображать: B2 -> B1 (frequency rank 1395)
+предполагать: B2 -> A2 (frequency rank 519)
+рассчитывать: B1 -> A2 (frequency rank 528)
+догадываться: B1 -> A2 (frequency rank 650)
+доверять: B1 -> A2 (frequency rank 853)
+сочувствовать: B2 -> B1 (frequency rank 1867)
+уважать: B1 -> A2 (frequency rank 531)
+случаться: B1 -> A2 (frequency rank 522)
+развиваться: B2 -> A2 (frequency rank 705)
+уменьшаться: B2 -> B1 (frequency rank 1927)
+увеличиваться: B2 -> B1 (frequency rank 1393)
+приближаться: B2 -> A2 (frequency rank 456)
+бровь: B1 -> A2 (frequency rank 662)
+щека: B1 -> A2 (frequency rank 374)
+лоб: B1 -> A2 (frequency rank 290)
+локоть: B1 -> A2 (frequency rank 739)
+ладонь: B1 -> A2 (frequency rank 231)
+кулак: B1 -> A2 (frequency rank 388)
+кость: B1 -> A2 (frequency rank 560)
+зрение: B1 -> A2 (frequency rank 464)
+слух: B1 -> A2 (frequency rank 459)
+слеза: B1 -> A2 (frequency rank 254)
+пот: B1 -> A2 (frequency rank 945)
+дыхание: B1 -> A2 (frequency rank 552)
+диагноз: B2 -> B1 (frequency rank 2404)
+лечение: B1 -> A2 (frequency rank 463)
+жар: B1 -> A2 (frequency rank 941)
+тошнота: B2 -> B1 (frequency rank 2914)
+перелом: B2 -> B1 (frequency rank 2507)
+шрам: B2 -> B1 (frequency rank 2434)
+операция: B1 -> A2 (frequency rank 323)
+лечить: B1 -> A2 (frequency rank 859)
+подъезд: B1 -> A2 (frequency rank 733)
+забор: B1 -> A2 (frequency rank 715)
+памятник: B1 -> A2 (frequency rank 873)
+переход: B1 -> A2 (frequency rank 948)
+посёлок: B1 -> A2 (frequency rank 778)
+область: B1 -> A2 (frequency rank 245)
+население: B1 -> A2 (frequency rank 440)
+житель: B1 -> A2 (frequency rank 489)
+холм: B1 -> A2 (frequency rank 856)
+скала: B1 -> A2 (frequency rank 744)
+ветка: B1 -> A2 (frequency rank 813)
+корень: B1 -> A2 (frequency rank 762)
+куст: B1 -> A2 (frequency rank 391)
+сугроб: B2 -> B1 (frequency rank 2485)
+влажный: B1 -> A2 (frequency rank 451)
+ясный: B1 -> A2 (frequency rank 210)
+снежный: B1 -> A2 (frequency rank 409)
+морозный: B1 -> A2 (frequency rank 953)
+душно: B1 -> A2 (frequency rank 767)
+профессор: B1 -> A2 (frequency rank 237)
+поступать: B1 -> A2 (frequency rank 470)
+статья: B1 -> A2 (frequency rank 336)
+передача: B1 -> A2 (frequency rank 976)
+канал: B1 -> A2 (frequency rank 802)
+сцена: B1 -> A2 (frequency rank 478)
+роман: B1 -> A2 (frequency rank 268)
+стихи: B1 -> A2 (frequency rank 421)
+поэт: B1 -> A2 (frequency rank 278)
+сюжет: B2 -> B1 (frequency rank 1456)
+искусство: B1 -> A2 (frequency rank 380)
+характер: B1 -> A2 (frequency rank 293)
+привычка: B1 -> A2 (frequency rank 855)
+поведение: B1 -> A2 (frequency rank 668)
+мужество: B2 -> B1 (frequency rank 2283)
+ответственность: B1 -> A2 (frequency rank 940)
+воспитание: B2 -> B1 (frequency rank 1606)
+уважение: B1 -> A2 (frequency rank 943)
+мудрость: B2 -> B1 (frequency rank 2022)
+благодаря: B1 -> A2 (frequency rank 314)
+несмотря: B1 -> A2 (frequency rank 218)
+вдоль: B1 -> A2 (frequency rank 226)
+насчёт: B1 -> A2 (frequency rank 244)
+ради: B1 -> A2 (frequency rank 209)
+напротив: B1 -> A2 (frequency rank 262)
+позади: B1 -> A2 (frequency rank 316)
+впереди: B1 -> A2 (frequency rank 194)
+сверху: B1 -> A2 (frequency rank 254)
+снизу: B1 -> A2 (frequency rank 356)
+снаружи: B1 -> A2 (frequency rank 528)
+нечего: B1 -> A2 (frequency rank 196)
+незачем: B2 -> A2 (frequency rank 733)
+некогда: B1 -> A2 (frequency rank 324)
+серебряный: B1 -> A2 (frequency rank 336)
+бледный: B1 -> A2 (frequency rank 258)
+сутки: B1 -> A2 (frequency rank 404)
+сумерки: B2 -> B1 (frequency rank 1496)
+эпоха: B2 -> A2 (frequency rank 974)
+столетие: B2 -> B1 (frequency rank 1774)
+десяток: B1 -> A2 (frequency rank 260)
+сотня: B1 -> A2 (frequency rank 415)
+считаться: B1 -> A2 (frequency rank 297)
+являться: B2 -> A2 (frequency rank 94)
+становиться: B1 -> A2 (frequency rank 99)
+зависеть: B1 -> A2 (frequency rank 377)
+принадлежать: B2 -> A2 (frequency rank 350)
+участвовать: B1 -> A2 (frequency rank 457)
+употреблять: B2 -> B1 (frequency rank 1246)
+устраивать: B1 -> A2 (frequency rank 523)
+предупреждать: B1 -> A2 (frequency rank 778)
+защищать: B1 -> A2 (frequency rank 653)
+постепенно: B1 -> A2 (frequency rank 242)
+видимо: B1 -> A2 (frequency rank 184)
+едва: B1 -> A2 (frequency rank 153)
+наизусть: B1 -> A2 (frequency rank 681)
+вдвоём: B1 -> A2 (frequency rank 391)
+заранее: B1 -> A2 (frequency rank 308)
+навсегда: B1 -> A2 (frequency rank 278)
+надолго: B1 -> A2 (frequency rank 414)
+ненадолго: B1 -> A2 (frequency rank 598)
+случайно: B1 -> A2 (frequency rank 248)
+нарочно: B1 -> A2 (frequency rank 434)
+срочно: B1 -> A2 (frequency rank 375)
+батарея: B1 -> A2 (frequency rank 808)
+мешок: B1 -> A2 (frequency rank 400)
+отходить: B1 -> A2 (frequency rank 835)
+доходить: B1 -> A2 (frequency rank 757)
+увы: B1 -> A2 (frequency rank 346)
+неужели: B1 -> A2 (frequency rank 207)
+разве: B1 -> A2 (frequency rank 141)
+наоборот: B1 -> A2 (frequency rank 231)
+ситуация: B1 -> A2 (frequency rank 246)
+мнение: B1 -> A2 (frequency rank 297)
+уровень: B1 -> A2 (frequency rank 236)
+событие: B1 -> A2 (frequency rank 239)
+рассказ: B1 -> A2 (frequency rank 255)
+роль: B1 -> A2 (frequency rank 270)
+количество: B1 -> A2 (frequency rank 282)
+тип: B1 -> A2 (frequency rank 284)
+свобода: B1 -> A2 (frequency rank 285)
+желание: B1 -> A2 (frequency rank 309)
+право: B1 -> A2 (frequency rank 69)
+посылать: B1 -> A2 (frequency rank 592)
+следовать: B1 -> A2 (frequency rank 84)
+бить: B1 -> A2 (frequency rank 167)
+держаться: B1 -> A2 (frequency rank 210)
+действовать: B1 -> A2 (frequency rank 199)
+кончаться: B1 -> A2 (frequency rank 719)
+означать: B1 -> A2 (frequency rank 316)
+занимать: B1 -> A2 (frequency rank 327)
+отпускать: B1 -> A2 (frequency rank 959)
+отмечать: B1 -> A2 (frequency rank 903)
+дрожать: B1 -> A2 (frequency rank 329)
+поворачиваться: B1 -> A2 (frequency rank 923)
+армия: B1 -> A2 (frequency rank 122)
+президент: B1 -> A2 (frequency rank 197)
+правительство: B1 -> A2 (frequency rank 233)
+наука: B1 -> A2 (frequency rank 238)
+суд: B1 -> A2 (frequency rank 287)
+борьба: B1 -> A2 (frequency rank 258)
+толпа: B1 -> A2 (frequency rank 261)
+член: B1 -> A2 (frequency rank 225)
+союз: B1 -> A2 (frequency rank 240)
+развитие: B2 -> A2 (frequency rank 227)
+оружие: B2 -> A2 (frequency rank 221)
+король: B1 -> A2 (frequency rank 241)
+вера: B1 -> A2 (frequency rank 244)
+дух: B1 -> A2 (frequency rank 200)
+удар: B1 -> A2 (frequency rank 203)
+труд: B1 -> A2 (frequency rank 105)
+положение: B2 -> A2 (frequency rank 179)
+черта: B2 -> A2 (frequency rank 183)
+образ: B2 -> A2 (frequency rank 86)
+собственный: B1 -> A2 (frequency rank 45)
+особый: B1 -> A2 (frequency rank 80)
+человеческий: B1 -> A2 (frequency rank 84)
+государственный: B1 -> A2 (frequency rank 93)
+знаменитый: B1 -> A2 (frequency rank 172)
+мёртвый: B1 -> A2 (frequency rank 165)
+дикий: B1 -> A2 (frequency rank 202)
+народный: B1 -> A2 (frequency rank 203)
+дальний: B1 -> A2 (frequency rank 207)
+реальный: B1 -> A2 (frequency rank 208)
+постоянный: B1 -> A2 (frequency rank 220)
+древний: B1 -> A2 (frequency rank 227)
+вечный: B1 -> A2 (frequency rank 229)
+рыжий: B1 -> A2 (frequency rank 211)
+научный: B1 -> A2 (frequency rank 191)
+ведь: B1 -> A2 (frequency rank 64)
+лишь: B1 -> A2 (frequency rank 88)
+вполне: B1 -> A2 (frequency rank 151)
+довольно: B1 -> A2 (frequency rank 155)
+молча: B1 -> A2 (frequency rank 183)
+зато: B1 -> A2 (frequency rank 197)
+вскоре: B1 -> A2 (frequency rank 211)
+слегка: B1 -> A2 (frequency rank 210)
+никак: B1 -> A2 (frequency rank 152)
+возле: B1 -> A2 (frequency rank 154)
+удовольствие: B1 -> A2 (frequency rank 343)
+факт: B1 -> A2 (frequency rank 338)
+значение: B1 -> A2 (frequency rank 419)
+способ: B1 -> A2 (frequency rank 422)
+впечатление: B1 -> A2 (frequency rank 434)
+знание: B1 -> A2 (frequency rank 442)
+беда: B1 -> A2 (frequency rank 465)
+попытка: B1 -> A2 (frequency rank 472)
+направление: B1 -> A2 (frequency rank 453)
+сотрудник: B1 -> A2 (frequency rank 455)
+неожиданный: B1 -> A2 (frequency rank 247)
+удивительный: B1 -> A2 (frequency rank 261)
+верхний: B1 -> A2 (frequency rank 243)
+нижний: B1 -> A2 (frequency rank 246)
+пожилой: B1 -> A2 (frequency rank 274)
+седой: B1 -> A2 (frequency rank 278)
+строгий: B1 -> A2 (frequency rank 282)
+непонятный: B1 -> A2 (frequency rank 280)
+обыкновенный: B1 -> A2 (frequency rank 273)
+официальный: B1 -> A2 (frequency rank 271)
+временный: B1 -> A2 (frequency rank 287)
+печальный: B1 -> A2 (frequency rank 291)
+тайный: B1 -> A2 (frequency rank 239)
+сумасшедший: B1 -> A2 (frequency rank 266)
+вероятно: B1 -> A2 (frequency rank 237)
+наверняка: B1 -> A2 (frequency rank 274)
+немедленно: B1 -> A2 (frequency rank 223)
+внезапно: B1 -> A2 (frequency rank 261)
+резко: B1 -> A2 (frequency rank 224)
+полностью: B1 -> A2 (frequency rank 236)
+абсолютно: B1 -> A2 (frequency rank 285)
+окончательно: B2 -> A2 (frequency rank 289)
+одновременно: B1 -> A2 (frequency rank 227)
+строго: B1 -> A2 (frequency rank 272)
+естественно: B1 -> A2 (frequency rank 228)
+очевидно: B1 -> A2 (frequency rank 270)
+четверо: B1 -> A2 (frequency rank 376)
+медицинский: B1 -> A2 (frequency rank 311)
+неприятный: B1 -> A2 (frequency rank 306)
+привычный: B1 -> A2 (frequency rank 303)
+одинаковый: B1 -> A2 (frequency rank 381)
+опытный: B1 -> A2 (frequency rank 379)
+нежный: B1 -> A2 (frequency rank 329)
+жестокий: B1 -> A2 (frequency rank 385)
+кожаный: B1 -> A2 (frequency rank 338)
+стеклянный: B1 -> A2 (frequency rank 395)
+прозрачный: B1 -> A2 (frequency rank 317)
+европейский: B1 -> A2 (frequency rank 366)
+жалеть: B1 -> A2 (frequency rank 396)
+лезть: B1 -> A2 (frequency rank 347)
+выполнять: B1 -> A2 (frequency rank 376)
+повезти: B1 -> A2 (frequency rank 374)
+замуж: B1 -> A2 (frequency rank 374)
+отличаться: B1 -> A2 (frequency rank 384)
+выступать: B1 -> A2 (frequency rank 358)
+заглядывать: B1 -> A2 (frequency rank 697)
+рассматривать: B2 -> A2 (frequency rank 405)
+доказывать: B1 -> A2 (frequency rank 739)
+утверждать: B2 -> A2 (frequency rank 361)
+определять: B2 -> A2 (frequency rank 754)
+обращать: B1 -> A2 (frequency rank 407)
+испытывать: B2 -> A2 (frequency rank 346)
+махать: B1 -> A2 (frequency rank 637)
+возражать: B1 -> A2 (frequency rank 700)
+неподалёку: B1 -> A2 (frequency rank 388)
+аккуратно: B1 -> A2 (frequency rank 340)
+напрасно: B1 -> A2 (frequency rank 399)
+изредка: B1 -> A2 (frequency rank 403)
+тщательно: B2 -> A2 (frequency rank 320)
+всерьёз: B1 -> A2 (frequency rank 385)
+ровно: B1 -> A2 (frequency rank 302)
+сперва: B1 -> A2 (frequency rank 309)
+мгновенно: B2 -> A2 (frequency rank 303)
+буквально: B1 -> A2 (frequency rank 296)
+практически: B1 -> A2 (frequency rank 265)
+заметно: B1 -> A2 (frequency rank 327)
+охотно: B1 -> A2 (frequency rank 368)
+дважды: B1 -> A2 (frequency rank 360)
+навстречу: B1 -> A2 (frequency rank 255)
+кругом: B1 -> A2 (frequency rank 297)
+посреди: B1 -> A2 (frequency rank 355)
+внутрь: B1 -> A2 (frequency rank 369)
+ящик: B1 -> A2 (frequency rank 316)
+повод: B1 -> A2 (frequency rank 328)
+дурак: B1 -> A2 (frequency rank 331)
+круг: B1 -> A2 (frequency rank 337)
+темнота: B1 -> A2 (frequency rank 353)
+большинство: B1 -> A2 (frequency rank 355)
+организация: B1 -> A2 (frequency rank 356)
+дым: B1 -> A2 (frequency rank 357)
+курс: B1 -> A2 (frequency rank 390)
+выражение: B1 -> A2 (frequency rank 362)
+мозг: B1 -> A2 (frequency rank 366)
+чудо: B1 -> A2 (frequency rank 393)
+линия: B1 -> A2 (frequency rank 399)
+крик: B1 -> A2 (frequency rank 402)
+процент: B1 -> A2 (frequency rank 406)
+ужас: B1 -> A2 (frequency rank 418)
+пыль: B1 -> A2 (frequency rank 441)
+хвост: B1 -> A2 (frequency rank 461)
+высота: B1 -> A2 (frequency rank 469)
+мастер: B1 -> A2 (frequency rank 485)
+разбираться: B1 -> A2 (frequency rank 711)
+выпускать: B1 -> A2 (frequency rank 633)
+превращаться: B1 -> A2 (frequency rank 767)
+направлять: B2 -> B1 (frequency rank 1524)
+оглядываться: B1 -> A2 (frequency rank 558)
+шептать: B1 -> A2 (frequency rank 931)
+стучать: B1 -> A2 (frequency rank 497)
+прятать: B1 -> A2 (frequency rank 731)
+радостный: B1 -> A2 (frequency rank 437)
+великолепный: B1 -> A2 (frequency rank 440)
+невероятный: B1 -> A2 (frequency rank 445)
+чудесный: B1 -> A2 (frequency rank 469)
+необычный: B1 -> A2 (frequency rank 490)
+благодарный: B1 -> A2 (frequency rank 530)
+ласковый: B1 -> A2 (frequency rank 538)
+талантливый: B1 -> A2 (frequency rank 522)
+осторожный: B1 -> A2 (frequency rank 495)
+гордый: B1 -> A2 (frequency rank 516)
+мудрый: B1 -> A2 (frequency rank 494)
+усталый: B1 -> A2 (frequency rank 464)
+недовольный: B1 -> A2 (frequency rank 473)
+противный: B1 -> A2 (frequency rank 524)
+тревожный: B2 -> A2 (frequency rank 536)
+культурный: B1 -> A2 (frequency rank 411)
+посторонний: B1 -> A2 (frequency rank 414)
+космический: B1 -> A2 (frequency rank 416)
+плоский: B1 -> A2 (frequency rank 427)
+электрический: B1 -> A2 (frequency rank 429)
+деревенский: B1 -> A2 (frequency rank 430)
+жирный: B1 -> A2 (frequency rank 433)
+подземный: B1 -> A2 (frequency rank 435)
+подходящий: B1 -> A2 (frequency rank 443)
+искусственный: B1 -> A2 (frequency rank 454)
+уважаемый: B1 -> A2 (frequency rank 455)
+письменный: B1 -> A2 (frequency rank 456)
+тесный: B1 -> A2 (frequency rank 466)
+учебный: B1 -> A2 (frequency rank 467)
+цветной: B1 -> A2 (frequency rank 472)
+разумный: B1 -> A2 (frequency rank 477)
+ответственный: B1 -> A2 (frequency rank 486)
+предыдущий: B1 -> A2 (frequency rank 491)
+сельский: B1 -> A2 (frequency rank 513)
+смех: B1 -> A2 (frequency rank 503)
+образование: B1 -> A2 (frequency rank 505)
+специалист: B1 -> A2 (frequency rank 504)
+работник: B1 -> A2 (frequency rank 541)
+руководитель: B1 -> A2 (frequency rank 488)
+артист: B1 -> A2 (frequency rank 515)
+читатель: B1 -> A2 (frequency rank 527)
+мальчишка: B1 -> A2 (frequency rank 506)
+старуха: B1 -> A2 (frequency rank 487)
+родина: B1 -> A2 (frequency rank 509)
+личность: B2 -> A2 (frequency rank 510)
+сомнение: B1 -> A2 (frequency rank 524)
+участие: B1 -> A2 (frequency rank 517)
+скорость: B1 -> A2 (frequency rank 511)
+участок: B1 -> A2 (frequency rank 512)
+костёр: B1 -> A2 (frequency rank 521)
+зверь: B1 -> A2 (frequency rank 514)
+пауза: B1 -> A2 (frequency rank 533)
+порог: B1 -> A2 (frequency rank 535)
+дворец: B1 -> A2 (frequency rank 493)
+тюрьма: B1 -> A2 (frequency rank 492)
+тащить: B1 -> A2 (frequency rank 478)
+везти: B1 -> A2 (frequency rank 472)
+бороться: B1 -> A2 (frequency rank 443)
+интересовать: B1 -> A2 (frequency rank 446)
+скрывать: B1 -> A2 (frequency rank 469)
+продолжаться: B1 -> A2 (frequency rank 486)
+поддерживать: B1 -> A2 (frequency rank 513)
+страдать: B1 -> A2 (frequency rank 481)
+ненавидеть: B1 -> A2 (frequency rank 482)
+задумываться: B1 -> A2 (frequency rank 878)
+ежедневно: B1 -> A2 (frequency rank 471)
+нередко: B1 -> A2 (frequency rank 423)
+вначале: B1 -> A2 (frequency rank 436)
+потихоньку: B1 -> A2 (frequency rank 473)
+подробно: B1 -> A2 (frequency rank 457)
+уверенно: B1 -> A2 (frequency rank 411)
+искренне: B1 -> A2 (frequency rank 419)
+откровенно: B1 -> A2 (frequency rank 445)
+безусловно: B1 -> A2 (frequency rank 441)
+неважно: B1 -> A2 (frequency rank 505)
+неудобно: B1 -> A2 (frequency rank 440)
+обидно: B1 -> A2 (frequency rank 444)
+прилично: B1 -> A2 (frequency rank 667)
+терпеливо: B1 -> A2 (frequency rank 490)
+самостоятельно: B1 -> A2 (frequency rank 531)
+успешно: B1 -> A2 (frequency rank 472)
+пополам: B1 -> A2 (frequency rank 539)
+сбоку: B1 -> A2 (frequency rank 477)
+наружу: B1 -> A2 (frequency rank 429)
+вдали: B1 -> A2 (frequency rank 491)
+повсюду: B1 -> A2 (frequency rank 499)
+рукав: B1 -> A2 (frequency rank 556)
+энергия: B1 -> A2 (frequency rank 568)
+сигарета: B1 -> A2 (frequency rank 570)
+постель: B1 -> A2 (frequency rank 577)
+тайна: B1 -> A2 (frequency rank 578)
+воспоминание: B1 -> A2 (frequency rank 581)
+преступление: B2 -> A2 (frequency rank 587)
+планета: B1 -> A2 (frequency rank 589)
+опасность: B1 -> A2 (frequency rank 590)
+способность: B1 -> A2 (frequency rank 598)
+беседа: B1 -> A2 (frequency rank 605)
+вывод: B1 -> A2 (frequency rank 607)
+множество: B2 -> A2 (frequency rank 609)
+приятель: B1 -> A2 (frequency rank 619)
+колесо: B1 -> A2 (frequency rank 639)
+шофёр: B1 -> A2 (frequency rank 640)
+совесть: B1 -> A2 (frequency rank 642)
+суть: B2 -> A2 (frequency rank 643)
+портрет: B1 -> A2 (frequency rank 655)
+любопытный: B1 -> A2 (frequency rank 564)
+просторный: B1 -> A2 (frequency rank 571)
+праздничный: B1 -> A2 (frequency rank 583)
+ненужный: B1 -> A2 (frequency rank 585)
+квадратный: B1 -> A2 (frequency rank 586)
+влюблённый: B1 -> A2 (frequency rank 588)
+бумажный: B1 -> A2 (frequency rank 592)
+электронный: B1 -> A2 (frequency rank 595)
+фантастический: B1 -> A2 (frequency rank 599)
+невысокий: B1 -> A2 (frequency rank 609)
+лысый: B1 -> A2 (frequency rank 611)
+жидкий: B1 -> A2 (frequency rank 619)
+сонный: B1 -> A2 (frequency rank 626)
+природный: B1 -> A2 (frequency rank 630)
+зарубежный: B1 -> A2 (frequency rank 632)
+доступный: B1 -> A2 (frequency rank 640)
+независимый: B1 -> A2 (frequency rank 643)
+театральный: B1 -> A2 (frequency rank 644)
+денежный: B1 -> A2 (frequency rank 552)
+меняться: B1 -> A2 (frequency rank 601)
+драться: B1 -> A2 (frequency rank 605)
+удачно: B1 -> A2 (frequency rank 568)
+бесполезно: B1 -> A2 (frequency rank 572)
+регулярно: B1 -> A2 (frequency rank 591)
+намного: B1 -> A2 (frequency rank 594)
+нелегко: B1 -> A2 (frequency rank 622)
+заново: B1 -> A2 (frequency rank 654)
+отовсюду: B2 -> A2 (frequency rank 874)
+просьба: B1 -> A2 (frequency rank 759)
+середина: B1 -> A2 (frequency rank 698)
+расстояние: B1 -> A2 (frequency rank 738)
+грязь: B1 -> A2 (frequency rank 680)
+пятно: B1 -> A2 (frequency rank 661)
+плащ: B1 -> A2 (frequency rank 706)
+платок: B1 -> A2 (frequency rank 712)
+хозяйка: B1 -> A2 (frequency rank 678)
+помещение: B1 -> A2 (frequency rank 666)
+безопасность: B1 -> A2 (frequency rank 672)
+тревога: B1 -> A2 (frequency rank 665)
+обстановка: B1 -> A2 (frequency rank 660)
+заявление: B1 -> A2 (frequency rank 681)
+записка: B1 -> A2 (frequency rank 710)
+краска: B1 -> A2 (frequency rank 719)
+капля: B1 -> A2 (frequency rank 703)
+вес: B1 -> A2 (frequency rank 704)
+лапа: B1 -> A2 (frequency rank 696)
+политика: B1 -> A2 (frequency rank 702)
+внимательный: B1 -> A2 (frequency rank 709)
+уютный: B1 -> A2 (frequency rank 720)
+шумный: B1 -> A2 (frequency rank 715)
+прохладный: B1 -> A2 (frequency rank 706)
+обязательный: B1 -> A2 (frequency rank 665)
+удачный: B1 -> A2 (frequency rank 758)
+выгодный: B1 -> A2 (frequency rank 756)
+идеальный: B1 -> A2 (frequency rank 696)
+наивный: B1 -> A2 (frequency rank 687)
+порядочный: B1 -> A2 (frequency rank 692)
+испуганный: B1 -> A2 (frequency rank 760)
+уличный: B1 -> A2 (frequency rank 674)
+резиновый: B1 -> A2 (frequency rank 675)
+студенческий: B1 -> A2 (frequency rank 704)
+дневной: B1 -> A2 (frequency rank 724)
+звонкий: B1 -> A2 (frequency rank 735)
+молочный: B1 -> A2 (frequency rank 739)
+ближний: B2 -> A2 (frequency rank 742)
+дорожный: B1 -> A2 (frequency rank 759)
+шуметь: B1 -> A2 (frequency rank 688)
+течь: B1 -> A2 (frequency rank 690)
+предпочитать: B1 -> A2 (frequency rank 698)
+провожать: B1 -> A2 (frequency rank 717)
+рисковать: B1 -> A2 (frequency rank 761)
+девчонка: B1 -> A2 (frequency rank 803)
+пёс: B1 -> A2 (frequency rank 789)
+помощник: B1 -> A2 (frequency rank 874)
+свидетель: B1 -> A2 (frequency rank 839)
+борода: B1 -> A2 (frequency rank 864)
+пиджак: B1 -> A2 (frequency rank 795)
+крыльцо: B1 -> A2 (frequency rank 796)
+фонарь: B1 -> A2 (frequency rank 811)
+палка: B1 -> A2 (frequency rank 810)
+верёвка: B1 -> A2 (frequency rank 851)
+топор: B1 -> A2 (frequency rank 831)
+пачка: B1 -> A2 (frequency rank 837)
+шоссе: B1 -> A2 (frequency rank 857)
+поворот: B1 -> A2 (frequency rank 858)
+надпись: B1 -> A2 (frequency rank 819)
+запись: B1 -> A2 (frequency rank 835)
+забота: B1 -> A2 (frequency rank 841)
+польза: B1 -> A2 (frequency rank 817)
+талант: B1 -> A2 (frequency rank 870)
+техника: B1 -> A2 (frequency rank 801)
+сравнение: B1 -> A2 (frequency rank 774)
+достоинство: B2 -> A2 (frequency rank 780)
+страсть: B2 -> A2 (frequency rank 782)
+голод: B1 -> A2 (frequency rank 788)
+истина: B2 -> A2 (frequency rank 791)
+теория: B1 -> A2 (frequency rank 805)
+луч: B1 -> A2 (frequency rank 806)
+молчание: B1 -> A2 (frequency rank 807)
+контроль: B1 -> A2 (frequency rank 812)
+влияние: B1 -> A2 (frequency rank 814)
+пища: B1 -> A2 (frequency rank 840)
+открытие: B1 -> A2 (frequency rank 842)
+запас: B1 -> A2 (frequency rank 865)
+тайга: B1 -> A2 (frequency rank 866)
+произведение: B1 -> A2 (frequency rank 876)
+вызов: B1 -> A2 (frequency rank 878)
+смена: B1 -> A2 (frequency rank 880)
+потеря: B1 -> A2 (frequency rank 881)
+сигнал: B1 -> A2 (frequency rank 882)
+ожидание: B1 -> A2 (frequency rank 728)
+поколение: B1 -> A2 (frequency rank 753)
+содержание: B1 -> A2 (frequency rank 763)
+восторг: B1 -> A2 (frequency rank 859)
+болтать: B1 -> A2 (frequency rank 805)
+хохотать: B1 -> A2 (frequency rank 772)
+ночевать: B1 -> A2 (frequency rank 848)
+сметь: B1 -> A2 (frequency rank 856)
+жевать: B1 -> A2 (frequency rank 871)
+срочный: B1 -> A2 (frequency rank 785)
+худший: B1 -> A2 (frequency rank 782)
+забавный: B1 -> A2 (frequency rank 879)
+оригинальный: B1 -> A2 (frequency rank 776)
+искренний: B1 -> A2 (frequency rank 802)
+греческий: B1 -> A2 (frequency rank 803)
+почтовый: B1 -> A2 (frequency rank 811)
+шёлковый: B1 -> A2 (frequency rank 821)
+загорелый: B1 -> A2 (frequency rank 856)
+приезжий: B1 -> A2 (frequency rank 857)
+пушистый: B1 -> A2 (frequency rank 869)
+вверху: B1 -> A2 (frequency rank 775)
+босиком: B1 -> A2 (frequency rank 807)
+необходимость: B2 -> A2 (frequency rank 729)
+куча: B1 -> A2 (frequency rank 761)
+остаток: B1 -> A2 (frequency rank 765)
+шёпот: B1 -> A2 (frequency rank 770)
+юноша: B1 -> A2 (frequency rank 887)
+молодёжь: B1 -> A2 (frequency rank 924)
+молодость: B1 -> A2 (frequency rank 935)
+повесть: B1 -> A2 (frequency rank 905)
+строка: B1 -> A2 (frequency rank 901)
+традиция: B1 -> A2 (frequency rank 951)
+услуга: B1 -> A2 (frequency rank 954)
+итог: B1 -> A2 (frequency rank 929)
+обязанность: B1 -> A2 (frequency rank 979)
+поддержка: B1 -> A2 (frequency rank 988)
+лидер: B1 -> A2 (frequency rank 926)
+шеф: B1 -> A2 (frequency rank 955)
+редактор: B1 -> A2 (frequency rank 961)
+вор: B1 -> A2 (frequency rank 959)
+звание: B2 -> A2 (frequency rank 978)
+модель: B1 -> A2 (frequency rank 968)
+инструмент: B1 -> A2 (frequency rank 969)
+золото: B1 -> A2 (frequency rank 970)
+железо: B1 -> A2 (frequency rank 897)
+ткань: B1 -> A2 (frequency rank 920)
+кухонный: B1 -> A2 (frequency rank 947)
+чайный: B1 -> A2 (frequency rank 968)
+начальный: B1 -> A2 (frequency rank 887)
+натуральный: B1 -> A2 (frequency rank 908)
+ловкий: B1 -> A2 (frequency rank 891)
+скользкий: B1 -> A2 (frequency rank 892)
+несправедливый: B1 -> A2 (frequency rank 914)
+бодрый: B1 -> A2 (frequency rank 916)
+храбрый: B1 -> A2 (frequency rank 970)
+наглый: B1 -> A2 (frequency rank 922)
+нарядный: B1 -> A2 (frequency rank 971)
+сказочный: B1 -> A2 (frequency rank 952)
+романтический: B1 -> A2 (frequency rank 955)
+православный: B1 -> A2 (frequency rank 956)
+успешный: B1 -> A2 (frequency rank 977)
+материнский: B2 -> A2 (frequency rank 979)
+завидовать: B1 -> A2 (frequency rank 891)
+настаивать: B1 -> A2 (frequency rank 904)
+вздыхать: B1 -> A2 (frequency rank 910)
+сниться: B1 -> A2 (frequency rank 933)
+пугать: B1 -> A2 (frequency rank 937)
+делиться: B1 -> A2 (frequency rank 954)
+торговать: B1 -> A2 (frequency rank 965)
+халат: B1 -> A2 (frequency rank 921)
+глупость: B1 -> A2 (frequency rank 917)
+полёт: B1 -> A2 (frequency rank 895)
+угроза: B2 -> A2 (frequency rank 909)
+исключение: B1 -> A2 (frequency rank 910)
+подвал: B1 -> A2 (frequency rank 946)
+баня: B1 -> A2 (frequency rank 957)
+грузовик: B1 -> A2 (frequency rank 964)
+марка: B1 -> A2 (frequency rank 991)
+подавать: B1 -> A2 (frequency rank 503)
+указывать: B1 -> A2 (frequency rank 685)
+требоваться: B1 -> A2 (frequency rank 390)
+понадобиться: B1 -> A2 (frequency rank 512)
+наступать: B1 -> A2 (frequency rank 539)
+пускать: B1 -> A2 (frequency rank 353)
+возникать: B1 -> A2 (frequency rank 235)
+покидать: B1 -> A2 (frequency rank 906)
+подозревать: B1 -> A2 (frequency rank 554)
+тьма: B1 -> A2 (frequency rank 899)
+столб: B1 -> A2 (frequency rank 953)
+шар: B1 -> A2 (frequency rank 977)
+яма: B1 -> A2 (frequency rank 966)
+цепь: B1 -> A2 (frequency rank 938)
+жест: B1 -> A2 (frequency rank 972)
+поиск: B1 -> A2 (frequency rank 591)
+гражданин: B1 -> A2 (frequency rank 333)
+кривой: B1 -> A2 (frequency rank 384)
+густой: B1 -> A2 (frequency rank 228)
+шершавый: B2 -> B1 (frequency rank 1411)
+беспокоить: B1 -> A2 (frequency rank 992)
+волновать: B1 -> A2 (frequency rank 1000)
+хрупкий: B1 -> A2 (frequency rank 991)
+лохматый: B1 -> A2 (frequency rank 998)
+разрешение: B1 -> A2 (frequency rank 992)
+возвращение: B1 -> A2 (frequency rank 998)
+листок: B1 -> A2 (frequency rank 994)
+печка: B1 -> A2 (frequency rank 1000)
+наблюдение: B2 -> B1 (frequency rank 1008)
+двигатель: B1 -> A2 (frequency rank 995)
+пламя: B2 -> B1 (frequency rank 1021)
+последствие: B2 -> B1 (frequency rank 1085)
+сырой: B1 -> A2 (frequency rank 361)
+раздражение: B2 -> B1 (frequency rank 1528)
+смущённый: B2 -> B1 (frequency rank 1341)
+восхищение: B2 -> B1 (frequency rank 2156)
+восхищённый: B2 -> B1 (frequency rank 1198)
+разочарование: B2 -> B1 (frequency rank 2536)
+обиженный: B1 -> A2 (frequency rank 877)
+завистливый: B2 -> B1 (frequency rank 2148)
+потребность: B2 -> B1 (frequency rank 1146)
+доказательство: B2 -> B1 (frequency rank 1111)
+отчаяние: B2 -> B1 (frequency rank 1099)
+справедливость: B2 -> B1 (frequency rank 1190)
+желанный: B2 -> B1 (frequency rank 1117)
+дерзкий: B2 -> B1 (frequency rank 1165)
+стекло: B1 -> A2 (frequency rank 281)
+добро: B1 -> A2 (frequency rank 654)
+зло: B1 -> A2 (frequency rank 628)
+горе: B1 -> A2 (frequency rank 634)
+слава: B1 -> A2 (frequency rank 320)
+министр: B1 -> A2 (frequency rank 347)
+приём: B1 -> A2 (frequency rank 534)
+крыло: B1 -> A2 (frequency rank 603)
+мотор: B1 -> A2 (frequency rank 884)
+башня: B1 -> A2 (frequency rank 913)
+храм: B1 -> A2 (frequency rank 846)
+газ: B1 -> A2 (frequency rank 754)
+клетка: B1 -> A2 (frequency rank 752)
+пояс: B1 -> A2 (frequency rank 769)
+достигать: B1 -> A2 (frequency rank 928)
+совершать: B1 -> A2 (frequency rank 833)
+приобретать: B2 -> B1 (frequency rank 1223)
+протягивать: B1 -> A2 (frequency rank 995)
+обнаруживать: B2 -> B1 (frequency rank 1659)
+решаться: B1 -> A2 (frequency rank 764)
+бросаться: B1 -> A2 (frequency rank 753)
+прислушиваться: B1 -> A2 (frequency rank 571)
+бродить: B1 -> A2 (frequency rank 574)
+шагать: B1 -> A2 (frequency rank 611)
+ползти: B1 -> A2 (frequency rank 603)
+блестеть: B1 -> A2 (frequency rank 647)
+сиять: B1 -> A2 (frequency rank 624)
+гнать: B1 -> A2 (frequency rank 537)
+разглядывать: B1 -> A2 (frequency rank 515)
+представляться: B1 -> A2 (frequency rank 631)
+составлять: B1 -> A2 (frequency rank 317)
+дожидаться: B1 -> A2 (frequency rank 693)
+соображать: B1 -> A2 (frequency rank 763)
+оборачиваться: B1 -> A2 (frequency rank 840)
+катить: B1 -> A2 (frequency rank 401)
+стремиться: B2 -> A2 (frequency rank 422)
+скрываться: B1 -> A2 (frequency rank 889)
+производить: B1 -> A2 (frequency rank 575)
+уничтожать: B2 -> B1 (frequency rank 1364)
+вступать: B1 -> A2 (frequency rank 941)
+бормотать: B1 -> A2 (frequency rank 638)
+советский: B1 -> A2 (frequency rank 28)
+международный: B1 -> A2 (frequency rank 221)
+национальный: B1 -> A2 (frequency rank 209)
+исторический: B1 -> A2 (frequency rank 206)
+военный: B1 -> A2 (frequency rank 59)
+мировой: B1 -> A2 (frequency rank 158)
+способный: B1 -> A2 (frequency rank 141)
+частный: B1 -> A2 (frequency rank 270)
+естественный: B1 -> A2 (frequency rank 294)
+мощный: B1 -> A2 (frequency rank 249)
+резкий: B1 -> A2 (frequency rank 275)
+голый: B1 -> A2 (frequency rank 183)
+одетый: B1 -> A2 (frequency rank 254)
+обязанный: B1 -> A2 (frequency rank 260)
+святой: B1 -> A2 (frequency rank 262)
+глухой: B1 -> A2 (frequency rank 265)
+юный: B1 -> A2 (frequency rank 289)
+лесной: B1 -> A2 (frequency rank 293)
+каменный: B1 -> A2 (frequency rank 217)
+задний: B1 -> A2 (frequency rank 214)
+передний: B1 -> A2 (frequency rank 298)
+активный: B1 -> A2 (frequency rank 358)
+случайный: B1 -> A2 (frequency rank 364)
+волшебный: B1 -> A2 (frequency rank 362)
+старинный: B1 -> A2 (frequency rank 332)
+воздушный: B1 -> A2 (frequency rank 365)
+деловой: B1 -> A2 (frequency rank 376)
+дежурный: B1 -> A2 (frequency rank 340)
+обратный: B1 -> A2 (frequency rank 331)
+ровный: B1 -> A2 (frequency rank 326)
+равный: B1 -> A2 (frequency rank 316)
+мирный: B1 -> A2 (frequency rank 308)
+мрачный: B1 -> A2 (frequency rank 334)
+нынешний: B1 -> A2 (frequency rank 190)
+очередной: B1 -> A2 (frequency rank 148)
+определённый: B1 -> A2 (frequency rank 197)
+значительный: B2 -> A2 (frequency rank 276)
+технический: B1 -> A2 (frequency rank 199)
+физический: B1 -> A2 (frequency rank 263)
+внешний: B1 -> A2 (frequency rank 213)
+профессиональный: B1 -> A2 (frequency rank 318)
+творческий: B1 -> A2 (frequency rank 372)
+художественный: B1 -> A2 (frequency rank 390)
+металлический: B1 -> A2 (frequency rank 337)
+противоположный: B1 -> A2 (frequency rank 378)
+секретный: B1 -> A2 (frequency rank 399)
+пункт: B1 -> A2 (frequency rank 650)
+отделение: B1 -> A2 (frequency rank 658)
+собрание: B1 -> A2 (frequency rank 670)
+позиция: B1 -> A2 (frequency rank 629)
+база: B1 -> A2 (frequency rank 664)
+полоса: B1 -> A2 (frequency rank 677)
+вершина: B1 -> A2 (frequency rank 693)
+поверхность: B2 -> A2 (frequency rank 694)
+признак: B1 -> A2 (frequency rank 700)
+могила: B1 -> A2 (frequency rank 721)
+грех: B1 -> A2 (frequency rank 727)
+стенка: B1 -> A2 (frequency rank 732)
+борт: B1 -> A2 (frequency rank 736)
+взрыв: B1 -> A2 (frequency rank 737)
+экономика: B1 -> A2 (frequency rank 745)
+республика: B1 -> A2 (frequency rank 768)
+участник: B1 -> A2 (frequency rank 785)
+отличие: B1 -> A2 (frequency rank 797)
+исследование: B2 -> A2 (frequency rank 799)
+крест: B1 -> A2 (frequency rank 804)
+склад: B1 -> A2 (frequency rank 821)
+печать: B1 -> A2 (frequency rank 823)
+подготовка: B1 -> A2 (frequency rank 877)
+бумажка: B1 -> A2 (frequency rank 911)
+подробность: B1 -> A2 (frequency rank 869)
+особенность: B1 -> A2 (frequency rank 871)
+реакция: B1 -> A2 (frequency rank 776)
+затылок: B1 -> A2 (frequency rank 883)
+кабина: B1 -> A2 (frequency rank 861)
+строительство: B1 -> A2 (frequency rank 848)
+расчёт: B1 -> A2 (frequency rank 766)
+слой: B1 -> A2 (frequency rank 781)
+нарушение: B1 -> A2 (frequency rank 674)
+объект: B1 -> A2 (frequency rank 686)
+бригада: B1 -> A2 (frequency rank 699)
+поток: B1 -> A2 (frequency rank 707)
+появление: B2 -> A2 (frequency rank 711)
+корпус: B1 -> A2 (frequency rank 713)
+инспектор: B1 -> A2 (frequency rank 730)
+механизм: B1 -> A2 (frequency rank 898)
+сфера: B2 -> A2 (frequency rank 902)
+доля: B2 -> A2 (frequency rank 889)
+пресса: B1 -> A2 (frequency rank 868)
+период: B1 -> A2 (frequency rank 457)
+десятилетие: B2 -> B1 (frequency rank 1764)
+высший: B1 -> A2 (frequency rank 144)
+общественный: B1 -> A2 (frequency rank 180)
+дополнительный: B1 -> A2 (frequency rank 393)
+совместный: B1 -> A2 (frequency rank 377)
+единый: B2 -> A2 (frequency rank 225)
+заметный: B1 -> A2 (frequency rank 405)
+невидимый: B1 -> A2 (frequency rank 368)
+необыкновенный: B1 -> A2 (frequency rank 404)
+блестящий: B1 -> A2 (frequency rank 279)
+гигантский: B1 -> A2 (frequency rank 386)
+крошечный: B1 -> A2 (frequency rank 683)
+бесконечный: B1 -> A2 (frequency rank 357)
+многочисленный: B2 -> A2 (frequency rank 341)
+достойный: B1 -> A2 (frequency rank 391)
+жалкий: B1 -> A2 (frequency rank 369)
+суровый: B1 -> A2 (frequency rank 400)
+ледяной: B1 -> A2 (frequency rank 392)
+горный: B1 -> A2 (frequency rank 402)
+окружающий: B1 -> A2 (frequency rank 470)
+защита: B1 -> A2 (frequency rank 567)
+охрана: B1 -> A2 (frequency rank 558)
+ресурс: B2 -> B1 (frequency rank 1677)
+протест: B2 -> B1 (frequency rank 1950)
+преступник: B1 -> A2 (frequency rank 928)
+акция: B1 -> A2 (frequency rank 982)
+вклад: B2 -> B1 (frequency rank 2913)
+обсуждать: B1 -> A2 (frequency rank 738)
+начальство: B1 -> A2 (frequency rank 555)
+подчинённый: B2 -> B1 (frequency rank 1670)
+зависимость: B2 -> B1 (frequency rank 1281)
+светиться: B1 -> A2 (frequency rank 760)
+опушка: B2 -> B1 (frequency rank 2942)
+овраг: B2 -> B1 (frequency rank 1565)
+течение: B1 -> A2 (frequency rank 251)
+глубина: B1 -> A2 (frequency rank 428)
+вселенная: B2 -> B1 (frequency rank 1830)
+бок: B1 -> A2 (frequency rank 339)
+висок: B2 -> B1 (frequency rank 1935)
+ноздря: B2 -> B1 (frequency rank 2142)
+сустав: B2 -> B1 (frequency rank 2129)
+при: B1 -> A2 (frequency rank 53)
+более: B1 -> A2 (frequency rank 77)
+менее: B1 -> A2 (frequency rank 174)
+вновь: B1 -> A2 (frequency rank 193)
+весьма: B2 -> A2 (frequency rank 198)
+итак: B1 -> A2 (frequency rank 268)
+спустя: B1 -> A2 (frequency rank 280)
+накануне: B1 -> A2 (frequency rank 372)
+помимо: B2 -> A2 (frequency rank 377)
+включая: B1 -> A2 (frequency rank 404)
+поначалу: B1 -> A2 (frequency rank 393)
+отчего: B1 -> A2 (frequency rank 283)
+прочь: B1 -> A2 (frequency rank 395)
+некуда: B1 -> A2 (frequency rank 397)
+якобы: B2 -> A2 (frequency rank 345)
+верно: B1 -> A2 (frequency rank 229)
+явно: B1 -> A2 (frequency rank 220)
+еле: B1 -> A2 (frequency rank 293)
+крепко: B1 -> A2 (frequency rank 282)
+твёрдо: B1 -> A2 (frequency rank 306)
+широко: B1 -> A2 (frequency rank 310)
+мягко: B1 -> A2 (frequency rank 335)
+коротко: B1 -> A2 (frequency rank 337)
+ярко: B1 -> A2 (frequency rank 354)
+неловко: B1 -> A2 (frequency rank 381)
+сердито: B1 -> A2 (frequency rank 390)
+тихонько: B1 -> A2 (frequency rank 396)
+задумчиво: B1 -> A2 (frequency rank 336)
+свободно: B1 -> A2 (frequency rank 430)
+тесно: B1 -> A2 (frequency rank 514)
+глубоко: B1 -> A2 (frequency rank 304)
+постоянно: B1 -> A2 (frequency rank 251)
+ласково: B1 -> A2 (frequency rank 389)
+чётко: B1 -> A2 (frequency rank 412)
+вдобавок: B1 -> A2 (frequency rank 609)
+следовательно: B2 -> A2 (frequency rank 418)
+причём: B1 -> A2 (frequency rank 204)
+впрочем: B2 -> A2 (frequency rank 142)
+предок: B2 -> B1 (frequency rank 1476)
+потомок: B2 -> B1 (frequency rank 1954)
+наследство: B2 -> B1 (frequency rank 2561)
+фигура: B1 -> A2 (frequency rank 449)
+бородатый: B1 -> A2 (frequency rank 850)
+усатый: B1 -> A2 (frequency rank 987)
+худощавый: B2 -> B1 (frequency rank 1545)
+сутулый: B2 -> B1 (frequency rank 1785)
+смуглый: B1 -> A2 (frequency rank 783)
+курносый: B2 -> B1 (frequency rank 1683)
+аккуратный: B1 -> A2 (frequency rank 754)
+неряшливый: B2 -> B1 (frequency rank 2850)
+самоуверенный: B2 -> B1 (frequency rank 2050)
+рассуждать: B2 -> A2 (frequency rank 785)
+размышлять: B2 -> A2 (frequency rank 895)
+непременно: B1 -> A2 (frequency rank 332)
+удивительно: B1 -> A2 (frequency rank 347)
+значительно: B1 -> A2 (frequency rank 349)
+вечно: B1 -> A2 (frequency rank 339)
+немало: B1 -> A2 (frequency rank 328)
+нечто: B1 -> A2 (frequency rank 249)
+настолько: B1 -> A2 (frequency rank 252)
+насколько: B1 -> A2 (frequency rank 307)
+согласно: B2 -> A2 (frequency rank 323)
+далее: B1 -> A2 (frequency rank 257)
+собственно: B2 -> A2 (frequency rank 243)
+конкретный: B1 -> A2 (frequency rank 345)
+плотный: B1 -> A2 (frequency rank 350)
+истинный: B2 -> A2 (frequency rank 297)
+благородный: B2 -> A2 (frequency rank 307)
+финансовый: B1 -> A2 (frequency rank 328)
+гражданский: B2 -> A2 (frequency rank 283)
+литературный: B1 -> A2 (frequency rank 292)
+массовый: B2 -> A2 (frequency rank 335)
+стыдный: B1 -> A2 (frequency rank 285)
+душевный: B1 -> A2 (frequency rank 355)
+дальнейший: B2 -> A2 (frequency rank 241)
+вынужденный: B2 -> A2 (frequency rank 252)
+раненый: B1 -> A2 (frequency rank 333)
+разбитый: B1 -> A2 (frequency rank 346)
+могучий: B2 -> A2 (frequency rank 304)
+духовный: B2 -> A2 (frequency rank 312)
+стрелять: B1 -> A2 (frequency rank 212)
+судить: B1 -> A2 (frequency rank 228)
+заявлять: B2 -> B1 (frequency rank 1241)
+состоять: B1 -> A2 (frequency rank 286)
+обладать: B2 -> A2 (frequency rank 428)
+ощущать: B2 -> A2 (frequency rank 496)
+орать: B1 -> A2 (frequency rank 442)
+убивать: B1 -> A2 (frequency rank 392)
+воевать: B1 -> A2 (frequency rank 410)
+дама: B1 -> A2 (frequency rank 313)
+солдат: B1 -> A2 (frequency rank 92)
+представитель: B2 -> A2 (frequency rank 429)
+сознание: B2 -> A2 (frequency rank 271)
+воля: B1 -> A2 (frequency rank 329)
+приказ: B1 -> A2 (frequency rank 332)
+деятельность: B2 -> A2 (frequency rank 371)
+пространство: B1 -> A2 (frequency rank 397)
+ощущение: B1 -> A2 (frequency rank 407)
+производство: B2 -> A2 (frequency rank 412)
+материал: B1 -> A2 (frequency rank 417)
+обстоятельство: B2 -> A2 (frequency rank 423)
+степень: B2 -> A2 (frequency rank 424)
+мера: B1 -> A2 (frequency rank 152)
+край: B1 -> A2 (frequency rank 161)
+лагерь: B1 -> A2 (frequency rank 341)
+конь: B1 -> A2 (frequency rank 409)
+труба: B1 -> A2 (frequency rank 420)
+трубка: B1 -> A2 (frequency rank 230)
+слепой: B1 -> A2 (frequency rank 441)
+товарищ: B1 -> A2 (frequency rank 43)
+отдел: B1 -> A2 (frequency rank 435)
+секретарь: B1 -> A2 (frequency rank 443)
+территория: B1 -> A2 (frequency rank 470)
+дно: B1 -> A2 (frequency rank 473)
+предприятие: B1 -> A2 (frequency rank 477)
+заболевание: B1 -> A2 (frequency rank 480)
+принцип: B1 -> A2 (frequency rank 481)
+организм: B1 -> A2 (frequency rank 553)
+эхо: B1 -> A2 (frequency rank 563)
+зона: B1 -> A2 (frequency rank 573)
+изменение: B1 -> A2 (frequency rank 604)
+режим: B1 -> A2 (frequency rank 644)
+источник: B1 -> A2 (frequency rank 593)
+понятие: B1 -> A2 (frequency rank 599)
+представление: B1 -> A2 (frequency rank 597)
+усилие: B1 -> A2 (frequency rank 618)
+основа: B1 -> A2 (frequency rank 633)
+королева: B1 -> A2 (frequency rank 584)
+чиновник: B1 -> A2 (frequency rank 562)
+жертва: B1 -> A2 (frequency rank 554)
+сожаление: B1 -> A2 (frequency rank 542)
+отсутствие: B1 -> A2 (frequency rank 525)
+мгновение: B1 -> A2 (frequency rank 530)
+сквозь: B1 -> A2 (frequency rank 168)
+вовсе: B1 -> A2 (frequency rank 178)
+поскольку: B1 -> A2 (frequency rank 186)
+столь: B2 -> A2 (frequency rank 203)
+наиболее: B1 -> A2 (frequency rank 238)
+вслед: B1 -> A2 (frequency rank 246)
+тотчас: B2 -> A2 (frequency rank 279)
+непонятно: B1 -> A2 (frequency rank 331)
+невольно: B1 -> A2 (frequency rank 351)
+относительно: B1 -> A2 (frequency rank 366)
+крайне: B1 -> A2 (frequency rank 367)
+негромко: B1 -> A2 (frequency rank 371)
+впоследствии: B2 -> A2 (frequency rank 386)
+поспешно: B2 -> A2 (frequency rank 398)
+несомненно: B1 -> A2 (frequency rank 402)
+ранее: B1 -> A2 (frequency rank 405)
+фактически: B1 -> A2 (frequency rank 416)
+издали: B1 -> A2 (frequency rank 420)
+мысленно: B1 -> A2 (frequency rank 421)
+всюду: B1 -> A2 (frequency rank 428)
+отдельно: B1 -> A2 (frequency rank 456)
+грубо: B1 -> A2 (frequency rank 458)
+небрежно: B2 -> A2 (frequency rank 459)
+нисколько: B1 -> A2 (frequency rank 460)
+заодно: B1 -> A2 (frequency rank 462)
+благополучно: B1 -> A2 (frequency rank 464)
+глядеть: B1 -> A2 (frequency rank 54)
+велеть: B1 -> A2 (frequency rank 267)
+браться: B1 -> A2 (frequency rank 786)
+полагать: B2 -> A2 (frequency rank 342)
+выдавать: B1 -> A2 (frequency rank 566)
+попадаться: B1 -> A2 (frequency rank 810)
+пилить: B1 -> A2 (frequency rank 602)
+полагаться: B1 -> A2 (frequency rank 651)
+содержать: B1 -> A2 (frequency rank 654)
+применять: B1 -> A2 (frequency rank 667)
+иной: B1 -> A2 (frequency rank 56)
+скорый: B1 -> A2 (frequency rank 57)
+данный: B2 -> A2 (frequency rank 68)
+подобный: B1 -> A2 (frequency rank 75)
+прежний: B1 -> A2 (frequency rank 77)
+политический: B1 -> A2 (frequency rank 102)
+крайний: B1 -> A2 (frequency rank 156)
+социальный: B1 -> A2 (frequency rank 178)
+экономический: B1 -> A2 (frequency rank 182)
+видимый: B2 -> A2 (frequency rank 200)
+прочий: B2 -> A2 (frequency rank 230)
+грозный: B1 -> A2 (frequency rank 314)
+торопливый: B2 -> A2 (frequency rank 310)
+отечественный: B1 -> A2 (frequency rank 356)
+жизненный: B1 -> A2 (frequency rank 359)
+материальный: B1 -> A2 (frequency rank 396)
+таинственный: B1 -> A2 (frequency rank 397)
+служебный: B1 -> A2 (frequency rank 401)
+дурной: B1 -> A2 (frequency rank 403)
+громадный: B1 -> A2 (frequency rank 407)
+сплошной: B1 -> A2 (frequency rank 410)
+трудовой: B1 -> A2 (frequency rank 415)
+всеобщий: B2 -> A2 (frequency rank 417)
+славный: B1 -> A2 (frequency rank 419)
+малейший: B1 -> A2 (frequency rank 423)
+явный: B1 -> A2 (frequency rank 425)
+длительный: B1 -> A2 (frequency rank 428)
+ценный: B1 -> A2 (frequency rank 453)
+приличный: B1 -> A2 (frequency rank 465)
+недавний: B1 -> A2 (frequency rank 449)
+психический: B1 -> A2 (frequency rank 461)
+деталь: B1 -> A2 (frequency rank 923)
+ракета: B1 -> A2 (frequency rank 829)
+устройство: B1 -> A2 (frequency rank 809)
+заместитель: B1 -> A2 (frequency rank 790)
+аппарат: B1 -> A2 (frequency rank 601)
+узел: B1 -> A2 (frequency rank 983)
+щель: B1 -> A2 (frequency rank 981)
+контакт: B1 -> A2 (frequency rank 944)
+мужик: B1 -> A2 (frequency rank 217)
+присутствие: B1 -> A2 (frequency rank 996)
+норма: B1 -> A2 (frequency rank 936)
+любопытство: B1 -> A2 (frequency rank 826)
+напряжение: B1 -> A2 (frequency rank 783)
+структура: B1 -> A2 (frequency rank 750)
+функция: B1 -> A2 (frequency rank 673)
+создание: B1 -> A2 (frequency rank 669)
+явление: B1 -> A2 (frequency rank 610)
+тон: B1 -> A2 (frequency rank 600)
+основание: B1 -> A2 (frequency rank 594)
+существование: B1 -> A2 (frequency rank 583)
+предел: B1 -> A2 (frequency rank 575)
+гибель: B2 -> B1 (frequency rank 1079)
+министерство: B1 -> A2 (frequency rank 967)
+вещество: B1 -> A2 (frequency rank 956)
+заседание: B1 -> A2 (frequency rank 931)
+убийца: B1 -> A2 (frequency rank 832)
+хозяйство: B1 -> A2 (frequency rank 648)
+следователь: B1 -> A2 (frequency rank 631)
+выстрел: B1 -> A2 (frequency rank 623)
+руководство: B1 -> A2 (frequency rank 566)
+лёгкое: B1 -> A2 (frequency rank 565)
+убийство: B1 -> A2 (frequency rank 529)
+человечество: B1 -> A2 (frequency rank 522)
+существо: B1 -> A2 (frequency rank 495)
+масса: B1 -> A2 (frequency rank 446)
+сопровождать: B1 -> A2 (frequency rank 686)
+владеть: B1 -> A2 (frequency rank 713)
+соответствовать: B1 -> A2 (frequency rank 737)
+грозить: B1 -> A2 (frequency rank 749)
+хранить: B1 -> A2 (frequency rank 750)
+шевелиться: B1 -> A2 (frequency rank 751)
+присутствовать: B1 -> A2 (frequency rank 769)
+способствовать: B2 -> A2 (frequency rank 780)
+изображать: B1 -> A2 (frequency rank 794)
+выражать: B1 -> A2 (frequency rank 803)
+беседовать: B1 -> A2 (frequency rank 807)
+мчаться: B1 -> A2 (frequency rank 813)
+пропадать: B1 -> A2 (frequency rank 827)
+отсутствовать: B1 -> A2 (frequency rank 836)
+нуждаться: B1 -> A2 (frequency rank 837)
+трястись: B1 -> A2 (frequency rank 841)
+опасаться: B2 -> A2 (frequency rank 846)
+уверять: B1 -> A2 (frequency rank 875)
+охранять: B1 -> A2 (frequency rank 877)
+клясться: B1 -> A2 (frequency rank 879)
+таскать: B1 -> A2 (frequency rank 881)
+годиться: B1 -> A2 (frequency rank 887)
+хлопать: B1 -> A2 (frequency rank 898)
+виднеться: B2 -> A2 (frequency rank 901)
+учитывать: B1 -> A2 (frequency rank 909)
+докладывать: B2 -> A2 (frequency rank 914)
+мучить: B1 -> A2 (frequency rank 918)
+исполнять: B1 -> A2 (frequency rank 921)
+сверкать: B1 -> A2 (frequency rank 951)
+трясти: B1 -> A2 (frequency rank 955)
+отступать: B1 -> A2 (frequency rank 957)
+проявлять: B1 -> A2 (frequency rank 964)
+греметь: B1 -> A2 (frequency rank 970)
+придавать: B2 -> A2 (frequency rank 971)
+командовать: B1 -> A2 (frequency rank 708)
+классический: B1 -> A2 (frequency rank 543)
+типичный: B1 -> A2 (frequency rank 580)
+очевидный: B1 -> A2 (frequency rank 591)
+справедливый: B1 -> A2 (frequency rank 633)
+самостоятельный: B1 -> A2 (frequency rank 634)
+разнообразный: B1 -> A2 (frequency rank 637)
+уникальный: B1 -> A2 (frequency rank 654)
+эффективный: B1 -> A2 (frequency rank 573)
+практический: B1 -> A2 (frequency rank 606)
+положительный: B1 -> A2 (frequency rank 546)
+решительный: B1 -> A2 (frequency rank 554)
+нетерпеливый: B1 -> A2 (frequency rank 517)
+молчаливый: B1 -> A2 (frequency rank 531)
+старательный: B1 -> A2 (frequency rank 496)
+неуверенный: B1 -> A2 (frequency rank 550)
+нелепый: B1 -> A2 (frequency rank 514)
+дурацкий: B1 -> A2 (frequency rank 452)
+жуткий: B1 -> A2 (frequency rank 504)
+бешеный: B1 -> A2 (frequency rank 579)
+роскошный: B1 -> A2 (frequency rank 565)
+пыльный: B1 -> A2 (frequency rank 533)
+ржавый: B1 -> A2 (frequency rank 669)
+колючий: B1 -> A2 (frequency rank 502)
+мутный: B1 -> A2 (frequency rank 525)
+чёткий: B1 -> A2 (frequency rank 672)
+внезапный: B1 -> A2 (frequency rank 482)
+загадочный: B1 -> A2 (frequency rank 475)
+подозрительный: B1 -> A2 (frequency rank 584)
+хронический: B1 -> A2 (frequency rank 549)
+болезненный: B1 -> A2 (frequency rank 610)
+смертельный: B1 -> A2 (frequency rank 618)
+сердечный: B1 -> A2 (frequency rank 621)
+психологический: B1 -> A2 (frequency rank 558)
+эмоциональный: B1 -> A2 (frequency rank 668)
+беспомощный: B1 -> A2 (frequency rank 600)
+безнадёжный: B1 -> A2 (frequency rank 559)
+отчаянный: B1 -> A2 (frequency rank 526)
+напряжённый: B1 -> A2 (frequency rank 488)
+невыносимый: B1 -> A2 (frequency rank 671)
+безумный: B1 -> A2 (frequency rank 608)
+неподвижный: B1 -> A2 (frequency rank 508)
+крохотный: B1 -> A2 (frequency rank 625)
+тяжкий: B2 -> A2 (frequency rank 662)
+бурный: B1 -> A2 (frequency rank 622)
+торжественный: B1 -> A2 (frequency rank 556)
+гениальный: B1 -> A2 (frequency rank 537)
+выдающийся: B2 -> A2 (frequency rank 666)
+совершенный: B1 -> A2 (frequency rank 567)
+абсолютный: B1 -> A2 (frequency rank 575)
+окончательный: B1 -> A2 (frequency rank 670)
+максимальный: B1 -> A2 (frequency rank 483)
+солидный: B1 -> A2 (frequency rank 593)
+давний: B1 -> A2 (frequency rank 485)
+забытый: B1 -> A2 (frequency rank 493)
+предстоящий: B2 -> A2 (frequency rank 596)
+связанный: B1 -> A2 (frequency rank 124)
+некий: B2 -> A2 (frequency rank 169)
+принятый: B2 -> A2 (frequency rank 222)
+соответствующий: B2 -> A2 (frequency rank 269)
+земной: B1 -> A2 (frequency rank 305)
+стоящий: B1 -> A2 (frequency rank 352)
+неторопливый: B1 -> A2 (frequency rank 413)
+собачий: B1 -> A2 (frequency rank 431)
+стальной: B1 -> A2 (frequency rank 432)
+оперативный: B2 -> A2 (frequency rank 439)
+приёмный: B1 -> A2 (frequency rank 442)
+скрытый: B1 -> A2 (frequency rank 446)
+небесный: B1 -> A2 (frequency rank 448)
+последующий: B2 -> A2 (frequency rank 458)
+кровавый: B1 -> A2 (frequency rank 471)
+вольный: B1 -> A2 (frequency rank 474)
+железнодорожный: B1 -> A2 (frequency rank 478)
+уголовный: B2 -> A2 (frequency rank 479)
+подлинный: B1 -> A2 (frequency rank 481)
+химический: B1 -> A2 (frequency rank 489)
+медный: B1 -> A2 (frequency rank 499)
+традиционный: B1 -> A2 (frequency rank 500)
+рядовой: B1 -> A2 (frequency rank 505)
+моральный: B1 -> A2 (frequency rank 507)
+столичный: B1 -> A2 (frequency rank 511)
+конечный: B1 -> A2 (frequency rank 512)
+здешний: B1 -> A2 (frequency rank 528)
+чудовищный: B1 -> A2 (frequency rank 532)
+законный: B1 -> A2 (frequency rank 614)
+либо: B1 -> A2 (frequency rank 145)
+оттого: B2 -> A2 (frequency rank 301)
+особо: B1 -> A2 (frequency rank 342)
+вне: B1 -> A2 (frequency rank 361)
+нынче: B2 -> A2 (frequency rank 365)
+сидя: B1 -> A2 (frequency rank 383)
+стоя: B1 -> A2 (frequency rank 400)
+подобно: B2 -> A2 (frequency rank 425)
+соответственно: B2 -> A2 (frequency rank 442)
+поверх: B1 -> A2 (frequency rank 446)
+целиком: B1 -> A2 (frequency rank 484)
+вплоть: B2 -> A2 (frequency rank 497)
+изнутри: B1 -> A2 (frequency rank 501)
+одинаково: B1 -> A2 (frequency rank 502)
+насквозь: B1 -> A2 (frequency rank 503)
+недостаточно: B1 -> A2 (frequency rank 506)
+попросту: B2 -> A2 (frequency rank 511)
+вправду: B1 -> A2 (frequency rank 515)
+ничуть: B1 -> A2 (frequency rank 519)
+вплотную: B2 -> A2 (frequency rank 522)
+вопреки: B2 -> A2 (frequency rank 534)
+сравнительно: B1 -> A2 (frequency rank 535)
+недаром: B2 -> A2 (frequency rank 543)
+противно: B1 -> A2 (frequency rank 544)
+трижды: B1 -> A2 (frequency rank 548)
+внешне: B2 -> A2 (frequency rank 551)
+независимо: B1 -> A2 (frequency rank 555)
+вполголоса: B2 -> A2 (frequency rank 556)
+категорически: B1 -> A2 (frequency rank 558)
+чересчур: B1 -> A2 (frequency rank 565)
+наполовину: B1 -> A2 (frequency rank 566)
+отныне: B2 -> A2 (frequency rank 567)
+запросто: B1 -> A2 (frequency rank 571)
+поблизости: B1 -> A2 (frequency rank 574)
+вблизи: B1 -> A2 (frequency rank 587)
+вследствие: B2 -> A2 (frequency rank 593)
+предварительно: B1 -> A2 (frequency rank 596)
+неоднократно: B2 -> A2 (frequency rank 604)
+отчасти: B1 -> A2 (frequency rank 608)
+свыше: B2 -> A2 (frequency rank 613)
+понемногу: B1 -> A2 (frequency rank 628)
+неизбежно: B2 -> A2 (frequency rank 630)
+нехотя: B2 -> A2 (frequency rank 632)
+вовсю: B2 -> A2 (frequency rank 633)
+зачастую: B2 -> A2 (frequency rank 657)
+посередине: B1 -> A2 (frequency rank 658)
+приблизительно: B1 -> A2 (frequency rank 662)
+частично: B1 -> A2 (frequency rank 666)
+конкретно: B1 -> A2 (frequency rank 668)
+мельком: B2 -> A2 (frequency rank 670)
+негде: B1 -> A2 (frequency rank 673)
+наутро: B2 -> A2 (frequency rank 674)
+взамен: B2 -> A2 (frequency rank 675)
+частенько: B1 -> A2 (frequency rank 678)
+всячески: B2 -> A2 (frequency rank 679)
+наедине: B1 -> A2 (frequency rank 688)
+напоследок: B2 -> A2 (frequency rank 692)
+подолгу: B1 -> A2 (frequency rank 694)
+моментально: B1 -> A2 (frequency rank 697)
+определённо: B1 -> A2 (frequency rank 699)
+притом: B2 -> A2 (frequency rank 704)
+существенно: B2 -> A2 (frequency rank 708)
+хорошенько: B1 -> A2 (frequency rank 729)
+теоретически: B1 -> A2 (frequency rank 730)
+радостно: B1 -> A2 (frequency rank 326)
+печально: B1 -> A2 (frequency rank 466)
+нежно: B1 -> A2 (frequency rank 468)
+лениво: B1 -> A2 (frequency rank 469)
+пристально: B2 -> A2 (frequency rank 475)
+мрачно: B1 -> A2 (frequency rank 476)
+официально: B1 -> A2 (frequency rank 480)
+равнодушно: B1 -> A2 (frequency rank 482)
+горько: B1 -> A2 (frequency rank 483)
+нервно: B1 -> A2 (frequency rank 487)
+бесшумно: B1 -> A2 (frequency rank 496)
+дружно: B1 -> A2 (frequency rank 500)
+жадно: B1 -> A2 (frequency rank 504)
+гордо: B1 -> A2 (frequency rank 507)
+устало: B1 -> A2 (frequency rank 513)
+смело: B1 -> A2 (frequency rank 529)
+виновато: B1 -> A2 (frequency rank 533)
+возглавлять: B2 -> B1 (frequency rank 1388)
+осуществлять: B2 -> B1 (frequency rank 1413)
+мерцать: B2 -> B1 (frequency rank 1396)
+мыслить: B2 -> B1 (frequency rank 1439)
+внушать: B2 -> B1 (frequency rank 1469)
+ссылаться: B2 -> B1 (frequency rank 1766)
+свидетельствовать: B2 -> A2 (frequency rank 982)
+ступать: B2 -> A2 (frequency rank 985)
+мелькать: B1 -> A2 (frequency rank 987)
+вглядываться: B2 -> B1 (frequency rank 1060)
+метаться: B2 -> B1 (frequency rank 1135)
+отставка: B2 -> B1 (frequency rank 2085)
+вооружённый: B2 -> A2 (frequency rank 342)
+допустимый: B2 -> A2 (frequency rank 383)
+королевский: B1 -> A2 (frequency rank 541)
+коммерческий: B1 -> A2 (frequency rank 542)
+повышенный: B1 -> A2 (frequency rank 545)
+убеждённый: B2 -> A2 (frequency rank 551)
+слышный: B1 -> A2 (frequency rank 563)
+неопределённый: B2 -> A2 (frequency rank 572)
+религиозный: B1 -> A2 (frequency rank 578)
+преступный: B2 -> A2 (frequency rank 587)
+видный: B2 -> A2 (frequency rank 598)
+существующий: B2 -> A2 (frequency rank 602)
+развитый: B1 -> A2 (frequency rank 607)
+своеобразный: B1 -> A2 (frequency rank 612)
+обширный: B2 -> A2 (frequency rank 620)
+налоговый: B1 -> A2 (frequency rank 623)
+немалый: B2 -> A2 (frequency rank 624)
+хозяйственный: B1 -> A2 (frequency rank 635)
+пустынный: B1 -> A2 (frequency rank 639)
+нравственный: B2 -> A2 (frequency rank 641)
+крупнейший: B1 -> A2 (frequency rank 642)
+энергичный: B1 -> A2 (frequency rank 647)
+информационный: B1 -> A2 (frequency rank 648)
+районный: B1 -> A2 (frequency rank 656)
+интеллигентный: B1 -> A2 (frequency rank 658)
+нищий: B1 -> A2 (frequency rank 663)
+распоряжаться: B2 -> B1 (frequency rank 1963)
+претендовать: B2 -> B1 (frequency rank 2010)
+допрашивать: B2 -> B1 (frequency rank 2058)
+противоречить: B2 -> B1 (frequency rank 2301)
+обитать: B2 -> B1 (frequency rank 1953)
+возрастать: B2 -> B1 (frequency rank 1985)
+тенденция: B2 -> B1 (frequency rank 2235)
+
+# stress picked by frequency
+ужин -> у́жин (vs ужи́н)  | Что ты хочешь на ужин?
+парком -> па́рком (vs парко́м)  | Они живут рядом с парком.
+Помни -> по́мни (vs помни́)  | Помни об этом.
+уже -> уже́ (vs у́же)  | Ребёнок уже спит.
+парке -> па́рке (vs парке́)  | Дети играют в парке.
+Урок -> уро́к (vs у́рок)  | Урок начинается в восемь.
+лекарство -> лека́рство (vs ле́карство)  | Это лекарство мне помогает.
+еду -> е́ду (vs еду́)  | Я еду на работу на метро.
+гости -> го́сти (vs гости́)  | Наши гости приезжают каждое лето.
+гости -> го́сти (vs гости́)  | Приезжай к нам в гости!
+минут -> мину́т (vs ми́нут)  | Я ухожу через пять минут.
+мою -> мою́ (vs мо́ю)  | Кто взял мою ручку?
+стою -> стою́ (vs сто́ю)  | Я стою на остановке.
+парке -> па́рке (vs парке́)  | Мы гуляем в парке.
+ужин -> у́жин (vs ужи́н)  | Папа готовит ужин.
+после -> по́сле (vs после́)  | Я мо́ю посуду после ужина.
+ужина -> у́жина (vs ужи́на)  | Я мо́ю посуду после ужина.
+большая -> больша́я (vs бо́льшая)  | У меня большая семья.
+ужинаем -> у́жинаем (vs ужина́ем)  | Мы ужинаем всей семьёй.
+носки -> носки́ (vs но́ски)  | Мама, где мои носки?
+любим -> лю́бим (vs люби́м)  | Мы с женой любим путешествовать.
+видно -> ви́дно (vs видно́)  | Из окна́ видно море.
+уже -> уже́ (vs у́же)  | Ребёнок уже в кровати.
+Вода -> вода́ (vs во́да)  | Вода в море тёплая.
+ужин -> у́жин (vs ужи́н)  | Сегодня на ужин рыба.
+уже -> уже́ (vs у́же)  | Чай уже остыл.
+готов -> гото́в (vs го́тов)  | Завтрак готов!
+После -> по́сле (vs после́)  | После обеда я гуляю.
+Ужин -> у́жин (vs ужи́н)  | Ужин на столе.
+ужин -> у́жин (vs ужи́н)  | Приходи к нам на ужин.
+После -> по́сле (vs после́)  | После ужина мы смотрим кино.
+ужина -> у́жина (vs ужи́на)  | После ужина мы смотрим кино.
+После -> по́сле (vs после́)  | После работы я иду в спортзал.
+большая -> больша́я (vs бо́льшая)  | Наша школа очень большая.
+уже -> уже́ (vs у́же)  | Билеты в кино уже проданы.
+урок -> уро́к (vs у́рок)  | Учитель объясняет урок.
+уже -> уже́ (vs у́же)  | Спасибо, я уже поел.
+уже -> уже́ (vs у́же)  | Я жду уже два часа́.
+уже -> уже́ (vs у́же)  | Мой дедушка уже старый.
+большая -> больша́я (vs бо́льшая)  | Нам повезло, это большая удача.
+минут -> мину́т (vs ми́нут)  | Автобус будет через пять минут.
+Урок -> уро́к (vs у́рок)  | Урок начинается в четыре.
+минут -> мину́т (vs ми́нут)  | Я вернусь через десять минут.
+метров -> ме́тров (vs метро́в)  | До мо́ря сто метров.
+ношу -> ношу́ (vs но́шу)  | Я ношу белую рубашку.
+После -> по́сле (vs после́)  | После дождя па́хнет свежестью.
+стоит -> стои́т (vs сто́ит)  | Город стоит на реке.
+уже -> уже́ (vs у́же)  | Такси уже ждёт внизу.
+лекарство -> лека́рство (vs ле́карство)  | Я купил лекарство в аптеке.
+стоит -> стои́т (vs сто́ит)  | Обувь стоит у две́ри.
+уже -> уже́ (vs у́же)  | Она больна уже неделю.
+устали -> уста́ли (vs у́стали)  | Мы устали после дороги.
+после -> по́сле (vs после́)  | Мы устали после дороги.
+дороги -> доро́ги (vs до́роги)  | Мы устали после дороги.
+помочь -> помо́чь (vs по́мочь)  | Я могу тебе помочь.
+любим -> лю́бим (vs люби́м)  | Мы любим петь вместе.
+уже -> уже́ (vs у́же)  | Он болеет уже неделю.
+готов -> гото́в (vs го́тов)  | Обед готов!
+потом -> пото́м (vs по́том)  | Идите прямо, потом налево.
+ужин -> у́жин (vs ужи́н)  | Сначала ужин, потом кино.
+потом -> пото́м (vs по́том)  | Сначала ужин, потом кино.
+потом -> пото́м (vs по́том)  | Я позвоню тебе потом.
+потом -> пото́м (vs по́том)  | А что было потом?
+соли -> со́ли (vs соли́)  | Здесь ма́ло соли.
+готов -> гото́в (vs го́тов)  | Рис готов через двадцать минут.
+минут -> мину́т (vs ми́нут)  | Рис готов через двадцать минут.
+ужин -> у́жин (vs ужи́н)  | На ужин курица с картошкой.
+синей -> си́ней (vs сине́й)  | Мужчина в синей куртке.
+стоит -> стои́т (vs сто́ит)  | Там стоит молодая женщина.
+гости -> го́сти (vs гости́)  | Сегодня у нас гости.
+гости -> го́сти (vs гости́)  | Приходи в гости!
+почту -> по́чту (vs почту́)  | Напиши мне на почту.
+Урок -> уро́к (vs у́рок)  | Урок начинается в девять.
+урок -> уро́к (vs у́рок)  | Сегодня у нас урок русского.
+готов -> гото́в (vs го́тов)  | Проект почти готов.
+большая -> больша́я (vs бо́льшая)  | Россия — большая страна.
+стоит -> стои́т (vs сто́ит)  | Корабль стоит в порту.
+урок -> уро́к (vs у́рок)  | Во вторник у нас урок.
+уже -> уже́ (vs у́же)  | Я живу здесь уже месяц.
+уже -> уже́ (vs у́же)  | В ноябре уже холодно.
+Ужин -> у́жин (vs ужи́н)  | Ужин в семь.
+урок -> уро́к (vs у́рок)  | Это мой первый урок.
+второй -> второ́й (vs вто́рой)  | Это второй раз.
+Уже -> уже́ (vs у́же)  | Уже поздно, пора спать.
+пора -> пора́ (vs по́ра)  | Уже поздно, пора спать.
+парком -> па́рком (vs парко́м)  | Наш дом рядом с парком.
+готов -> гото́в (vs го́тов)  | Ваш сто́лик готов.
+гости -> го́сти (vs гости́)  | Приходи к нам в гости!
+После -> по́сле (vs после́)  | После работы я иду домой.
+после -> по́сле (vs после́)  | Увидимся после обеда.
+случай -> слу́чай (vs случа́й)  | На всякий случай возьми зонт.
+случай -> слу́чай (vs случа́й)  | Это был интересный случай.
+стене -> стене́ (vs сте́не)  | На стене висит картина.
+уже -> уже́ (vs у́же)  | Мы уже в пути.
+минут -> мину́т (vs ми́нут)  | Осталось пять минут.
+выхожу -> выхожу́ (vs вы́хожу)  | Я выхожу на следующей остановке.
+сели -> се́ли (vs сели́)  | Мы сели в автобус.
+помочь -> помо́чь (vs по́мочь)  | Я прошу тебя помочь.
+пола -> по́ла (vs пола́)  | Я по́днял ключи с пола.
+ужин -> у́жин (vs ужи́н)  | Она сама приготовила ужин.
+готов -> гото́в (vs го́тов)  | Я почти готов.
+Уже -> уже́ (vs у́же)  | Уже почти полночь.
+большая -> больша́я (vs бо́льшая)  | У него большая сила.
+видно -> ви́дно (vs видно́)  | С балкона видно море.
+ношу -> ношу́ (vs но́шу)  | Зимой я ношу пальто.
+большая -> больша́я (vs бо́льшая)  | Здесь большая очередь.
+поле -> по́ле (vs поле́)  | На поле стоит белая лошадь.
+стоит -> стои́т (vs сто́ит)  | На поле стоит белая лошадь.
+видно -> ви́дно (vs видно́)  | Ночью видно звёзды.
+стене -> стене́ (vs сте́не)  | На стене висит красивая картина.
+лекарство -> лека́рство (vs ле́карство)  | Это лекарство от боли.
+уже -> уже́ (vs у́же)  | У меня кашель уже неделю.
+уже -> уже́ (vs у́же)  | Скорая помощь уже едет.
+лекарство -> лека́рство (vs ле́карство)  | Это лекарство продают без рецепта?
+ношу -> ношу́ (vs но́шу)  | Я ношу очки.
+ужин -> у́жин (vs ужи́н)  | Я приглашаю тебя на ужин.
+помочь -> помо́чь (vs по́мочь)  | Она согласилась помочь.
+строят -> стро́ят (vs строя́т)  | Здесь строят новый дом.
+уже -> уже́ (vs у́же)  | Бельё уже сухое.
+лекарство -> лека́рство (vs ле́карство)  | Это горькое лекарство.
+помочь -> помо́чь (vs по́мочь)  | Позвольте вам помочь.
+соли -> со́ли (vs соли́)  | Добавь немного соли.
+почту -> по́чту (vs почту́)  | Я проверил почту.
+описать -> описа́ть (vs опи́сать)  | Это трудно описать словами.
+уже -> уже́ (vs у́же)  | Я уже заполнил документы.
+душа -> душа́ (vs ду́ша)  | У него добрая душа.
+цели -> це́ли (vs цели́)  | Мы достигли цели.
+стоит -> стои́т (vs сто́ит)  | Машина стоит во дворе.
+стоит -> стои́т (vs сто́ит)  | Стол стоит в углу.
+коробке -> коро́бке (vs коробке́)  | Что в этой коробке?
+коробку -> коро́бку (vs коробку́)  | Положи книги в коробку.
+уже -> уже́ (vs у́же)  | Ребёнок уже ходит.
+дорога -> доро́га (vs дорога́)  | Эта дорога ведёт к морю.
+морю -> мо́рю (vs морю́)  | Эта дорога ведёт к морю.
+уже -> уже́ (vs у́же)  | Боль уже прошла.
+лекарство -> лека́рство (vs ле́карство)  | Принимайте лекарство три ра́за в день.
+ужинать -> у́жинать (vs ужина́ть)  | Мама зовёт нас ужинать.
+стене -> стене́ (vs сте́не)  | Картина висит на стене.
+полон -> по́лон (vs поло́н)  | Автобус был полон людей.
+основная -> основна́я (vs осно́вная)  | Это основная проблема.
+основные -> основны́е (vs осно́вные)  | Выучи сначала основные слова́.
+После -> по́сле (vs после́)  | После болезни я ещё слабый.
+коробки -> коро́бки (vs коробки́)  | Что внутри коробки?
+пошли -> пошли́ (vs по́шли)  | Было холодно, однако мы пошли гулять.
+стоит -> стои́т (vs сто́ит)  | Дом стоит среди деревьев.
+потом -> пото́м (vs по́том)  | Идите вперёд, потом налево.
+большая -> больша́я (vs бо́льшая)  | Россия — очень большая страна.
+хорошей -> хоро́шей (vs хороше́й)  | Я в хорошей форме.
+минут -> мину́т (vs ми́нут)  | Подожди пару минут.
+большая -> больша́я (vs бо́льшая)  | Это большая сумма денег.
+запах -> за́пах (vs запа́х)  | Какой приятный запах!
+запах -> за́пах (vs запа́х)  | Я чувствую запах кофе.
+транспорта -> тра́нспорта (vs транспо́рта)  | Метро — удобное средство транспорта.
+лекарство -> лека́рство (vs ле́карство)  | Это лекарство быстрого действия.
+уже -> уже́ (vs у́же)  | Процесс уже идёт.
+бегу -> бегу́ (vs бе́гу)  | Я бегу на автобус.
+попали -> попа́ли (vs попали́)  | Мы попали под дождь.
+мою -> мою́ (vs мо́ю)  | Отдай мне мою книгу.
+гости -> го́сти (vs гости́)  | Заходи в гости!
+минут -> мину́т (vs ми́нут)  | Мясо надо жарить пять минут.
+случай -> слу́чай (vs случа́й)  | Возьми зонт на всякий случай.
+гости -> го́сти (vs гости́)  | Остальные гости придут позже.
+части -> ча́сти (vs части́)  | Мы живём в западной части го́рода.
+уже -> уже́ (vs у́же)  | Эти бананы уже спелые.
+лука -> лу́ка (vs лука́)  | От лука я пла́чу.
+запах -> за́пах (vs запа́х)  | Я не люблю запах чеснока.
+ужин -> у́жин (vs ужи́н)  | На ужин у нас макароны.
+гости -> го́сти (vs гости́)  | Внук приехал в гости.
+поле -> по́ле (vs поле́)  | В поле пасутся о́вцы.
+еду -> е́ду (vs еду́)  | Я еду на трамвае.
+большая -> больша́я (vs бо́льшая)  | В спальне большая кровать.
+стоят -> стоя́т (vs сто́ят)  | Книги стоят на по́лке.
+ношу -> ношу́ (vs но́шу)  | Летом я ношу футболки.
+ношу -> ношу́ (vs но́шу)  | Зимой я ношу сапоги́.
+ношу -> ношу́ (vs но́шу)  | Я ношу очки для чтения.
+стене -> стене́ (vs сте́не)  | На стене висят часы.
+запах -> за́пах (vs запа́х)  | Какой приятный запах духо́в!
+После -> по́сле (vs после́)  | После болезни я очень устал.
+поле -> по́ле (vs поле́)  | Коровы пасутся в поле.
+поле -> по́ле (vs поле́)  | Футбольное поле за школой.
+большие -> больши́е (vs бо́льшие)  | Сегодня большие во́лны.
+После -> по́сле (vs после́)  | После тренировки я устал.
+спали -> спа́ли (vs спали́)  | Мы спали в палатке.
+поле -> по́ле (vs поле́)  | Дети рвут цветы в поле.
+села -> се́ла (vs села́)  | Батарейка села.
+готов -> гото́в (vs го́тов)  | Отчёт готов.
+готов -> гото́в (vs го́тов)  | Ваш заказ готов.
+случай -> слу́чай (vs случа́й)  | Это был несчастный случай.
+клади -> клади́ (vs кла́ди)  | Не клади локти на стол.
+После -> по́сле (vs после́)  | После тренировки болят мышцы.
+уже -> уже́ (vs у́же)  | Он уже выздоровел.
+уже -> уже́ (vs у́же)  | Ты уже позавтракал?
+ужинаем -> у́жинаем (vs ужина́ем)  | Мы ужинаем в восемь.
+ужинать -> у́жинать (vs ужина́ть)  | Оставайся ужинать!
+уже -> уже́ (vs у́же)  | Чай уже остыл.
+парке -> па́рке (vs парке́)  | В парке красивый фонтан.
+стоит -> стои́т (vs сто́ит)  | Машина стоит на тротуаре.
+километров -> киломе́тров (vs километро́в)  | До посёлка десять километров.
+Вода -> вода́ (vs во́да)  | Вода в ручье холодная.
+стоит -> стои́т (vs сто́ит)  | Дом стоит на холме.
+скалу -> скалу́ (vs ска́лу)  | Он залез на скалу.
+Волны -> во́лны (vs волны́)  | Волны бьются о ска́лы.
+большая -> больша́я (vs бо́льшая)  | Саха́ра — самая большая пустыня.
+поле -> по́ле (vs поле́)  | В поле растут ромашки.
+После -> по́сле (vs после́)  | После дождя появилась радуга.
+После -> по́сле (vs после́)  | После дождя везде лужи.
+большие -> больши́е (vs бо́льшие)  | Скоро будут большие перемены.
+После -> по́сле (vs после́)  | После учёбы я работаю.
+правило -> пра́вило (vs прави́ло)  | Выучи это правило.
+правила -> пра́вила (vs прави́ла)  | Нет правила без исключения.
+Урок -> уро́к (vs у́рок)  | Урок географии начался́.
+Урок -> уро́к (vs у́рок)  | Урок литературы был интересный.
+парке -> па́рке (vs парке́)  | В парке стоит скульптура.
+стоит -> стои́т (vs сто́ит)  | В парке стоит скульптура.
+доброту -> доброту́ (vs добро́ту)  | Спасибо за вашу доброту.
+доброта -> доброта́ (vs добро́та)  | Её доброта всех удивляет.
+большая -> больша́я (vs бо́льшая)  | Это большая ответственность.
+стоит -> стои́т (vs сто́ит)  | Машина стоит перед домом.
+дороги -> доро́ги (vs до́роги)  | Вдоль дороги растут деревья.
+дорога -> доро́га (vs дорога́)  | Впереди длинная дорога.
+стоит -> стои́т (vs сто́ит)  | Кто-то стоит сзади.
+после -> по́сле (vs после́)  | Я лёг спать после полуночи.
+нападает -> напада́ет (vs напа́дает)  | Команда нападает весь матч.
+минут -> мину́т (vs ми́нут)  | Пешком туда десять минут.
+стоит -> стои́т (vs сто́ит)  | Суп стоит на плите.
+минут -> мину́т (vs ми́нут)  | Поезд отходит через пять минут.
+лужу -> лу́жу (vs лужу́)  | Обойди лужу.
+гости -> го́сти (vs гости́)  | Заезжайте к нам в гости!
+мою -> мою́ (vs мо́ю)  | Ветер унёс мою шляпу.
+почту -> по́чту (vs почту́)  | Я отнёс посылку на почту.
+уже -> уже́ (vs у́же)  | Ребёнок уже ползает.
+стене -> стене́ (vs сте́не)  | По стене ползает муха.
+ужин -> у́жин (vs ужи́н)  | На ужин у нас пельме́ни.
+Дорога -> доро́га (vs дорога́)  | Дорога круто идёт вверх.
+смогу -> смогу́ (vs смо́гу)  | Я не смогу прийти, увы.
+Пошли -> пошли́ (vs по́шли)  | Пошли мне фото.
+Урок -> уро́к (vs у́рок)  | Урок уже начался́.
+уже -> уже́ (vs у́же)  | Урок уже начался́.
+Лекарство -> лека́рство (vs ле́карство)  | Лекарство уже действует.
+уже -> уже́ (vs у́же)  | Лекарство уже действует.
+Дорога -> доро́га (vs дорога́)  | Дорога занимает час.
+мою -> мою́ (vs мо́ю)  | Отпусти мою ру́ку!
+стоит -> стои́т (vs сто́ит)  | Наука не стоит на месте.
+случай -> слу́чай (vs случа́й)  | Это особый случай.
+жаркое -> жа́ркое (vs жарко́е)  | Лето было жаркое.
+большим -> больши́м (vs бо́льшим)  | Концерт прошёл с большим успехом.
+стоит -> стои́т (vs сто́ит)  | Здесь стоит знак «стоп».
+уже -> уже́ (vs у́же)  | Ты уже взрослый!
+правила -> пра́вила (vs прави́ла)  | Здесь строгие правила.
+временная -> вре́менная (vs временна́я)  | Это временная работа.
+уже -> уже́ (vs у́же)  | Он, наверно, уже до́ма.
+одновременно -> одновре́менно (vs одновре́ме́нно)  | Мы пришли одновременно.
+одновременно -> одновре́менно (vs одновре́ме́нно)  | Нельзя делать всё одновременно.
+минут -> мину́т (vs ми́нут)  | Подожди пятнадцать минут.
+минут -> мину́т (vs ми́нут)  | Сейчас пятнадцать минут третьего.
+уже -> уже́ (vs у́же)  | Мне уже восемнадцать!
+сорок -> со́рок (vs соро́к)  | Отцу сорок лет.
+сорок -> со́рок (vs соро́к)  | Ехать сорок минут.
+минут -> мину́т (vs ми́нут)  | Ехать сорок минут.
+минут -> мину́т (vs ми́нут)  | В часе шестьдесят минут.
+километров -> киломе́тров (vs километро́в)  | Скорость семьдесят километров в час.
+метров -> ме́тров (vs метро́в)  | До мо́ря двести метров.
+метров -> ме́тров (vs метро́в)  | Пятьсот метров прямо.
+запах -> за́пах (vs запа́х)  | Какой неприятный запах!
+Вода -> вода́ (vs во́да)  | Вода в озере прозрачная.
+Выходи -> выходи́ (vs вы́ходи)  | Выходи за меня замуж!
+большую -> большу́ю (vs бо́льшую)  | Я испытываю большую радость.
+открою -> откро́ю (vs открою́)  | Вы не возражаете, если я открою окно?
+потом -> пото́м (vs по́том)  | Сперва поешь, потом гуляй.
+стоит -> стои́т (vs сто́ит)  | Посреди́ комнаты стоит стол.
+коробки -> коро́бки (vs коробки́)  | Загляни внутрь коробки.
+видно -> ви́дно (vs видно́)  | В темноте ничего не видно.
+километров -> киломе́тров (vs километро́в)  | До го́рода пять километров.
+выноси -> выноси́ (vs вы́носи)  | Не выноси мне мозг!
+пыли -> пы́ли (vs пыли́)  | На по́лке много пыли.
+метров -> ме́тров (vs метро́в)  | Высота горы́ — две тысячи метров.
+Вода -> вода́ (vs во́да)  | Вода превратилась в лёд.
+Ужин -> у́жин (vs ужи́н)  | Ужин был великолепный.
+запах -> за́пах (vs запа́х)  | Какой противный запах!
+Лекарство -> лека́рство (vs ле́карство)  | Лекарство очень противное.
+душе -> душе́ (vs ду́ше)  | У меня тревожно на душе.
+стоит -> стои́т (vs сто́ит)  | Автомобиль стоит у до́ма.
+После -> по́сле (vs после́)  | После паузы он продолжил.
+Потом -> пото́м (vs по́том)  | Потом влево и прямо.
+уже -> уже́ (vs у́же)  | Ребёнок уже одевается самостоятельно.
+уже -> уже́ (vs у́же)  | Ребёнок уже в постели.
+постели -> посте́ли (vs постели́)  | Ребёнок уже в постели.
+открою -> откро́ю (vs открою́)  | Я открою тебе тайну.
+парке -> па́рке (vs парке́)  | Колесо обозрения в парке.
+стене -> стене́ (vs сте́не)  | На стене висит портрет бабушки.
+ужин -> у́жин (vs ужи́н)  | Это праздничный ужин.
+метров -> ме́тров (vs метро́в)  | Квартира — пятьдесят квадратных метров.
+парку -> па́рку (vs парку́)  | Влюблённые гуляли по парку.
+лекарство -> лека́рство (vs ле́карство)  | Принимайте лекарство регулярно.
+уже -> уже́ (vs у́же)  | Мне уже намного лучше.
+большую -> большу́ю (vs бо́льшую)  | Напиши большую букву.
+После -> по́сле (vs после́)  | После дождя везде грязь.
+велики -> велики́ (vs ве́лики)  | Штаны мне велики.
+правила -> пра́вила (vs прави́ла)  | Соблюдайте правила дорожного движения.
+пошли -> пошли́ (vs по́шли)  | Девчонки пошли гулять.
+планирую -> плани́рую (vs планиру́ю)  | Я планирую поездку в Казань.
+ношу -> ношу́ (vs но́шу)  | Летом я ношу шляпу.
+После -> по́сле (vs после́)  | После поворота направо.
+случай -> слу́чай (vs случа́й)  | Возьми на всякий случай про запас.
+большая -> больша́я (vs бо́льшая)  | Это большая потеря для всех.
+готов -> гото́в (vs го́тов)  | Подай сигнал, когда будешь готов.
+После -> по́сле (vs после́)  | После о́тпуска она загорелая.
+уже -> уже́ (vs у́же)  | Ему восемнадцать, он уже юноша.
+уже -> уже́ (vs у́же)  | Малыш уже спит.
+железа -> желе́за (vs железа́)  | Воро́та сделаны из железа.
+железа -> желе́за (vs железа́)  | В яблоках много железа.
+ужин -> у́жин (vs ужи́н)  | На ужин жареная рыба.
+дороги -> доро́ги (vs до́роги)  | Зимой дороги скользкие.
+ужин -> у́жин (vs ужи́н)  | У нас романтический ужин.
+парке -> па́рке (vs парке́)  | В парке живут бе́лки.
+голубь -> го́лубь (vs голу́бь)  | Белый голубь — символ мира.
+села -> се́ла (vs села́)  | Бабочка села на цветок.
+ношу -> ношу́ (vs но́шу)  | Летом я ношу санда́лии.
+носки -> носки́ (vs но́ски)  | Положи в сумку трусы́ и носки.
+ужин -> у́жин (vs ужи́н)  | На ужин паста с курицей.
+правил -> пра́вил (vs прави́л)  | Нет правил без исключений.
+выношу -> выношу́ (vs вы́ношу)  | Я не выношу жару.
+большая -> больша́я (vs бо́льшая)  | Какая большая тыква!
+уже -> уже́ (vs у́же)  | Абрикосы уже спелые.
+большая -> больша́я (vs бо́льшая)  | На дороге большая яма.
+уже -> уже́ (vs у́же)  | Регистрация на рейс уже началась.
+гости -> го́сти (vs гости́)  | Невестка с внуками приехала в гости.
+стою -> стою́ (vs сто́ю)  | Я стою в пробке.
+минут -> мину́т (vs ми́нут)  | Электричка отходит через десять минут.
+еду -> е́ду (vs еду́)  | Я еду на работу на маршрутке.
+уже -> уже́ (vs у́же)  | Маршрутка уже ушла.
+после -> по́сле (vs после́)  | Позвони мне после прилёта.
+пора -> пора́ (vs по́ра)  | Мне пора постричься.
+коробку -> коро́бку (vs коробку́)  | Не выбрасывай эту коробку.
+стене -> стене́ (vs сте́не)  | Нужно просверлить дырку в стене.
+постелю -> постелю́ (vs посте́лю)  | Я постелю тебе на диване.
+Стена -> стена́ (vs сте́на)  | Стена шершавая.
+Урок -> уро́к (vs у́рок)  | Урок длится сорок пять минут.
+сорок -> со́рок (vs соро́к)  | Урок длится сорок пять минут.
+минут -> мину́т (vs ми́нут)  | Урок длится сорок пять минут.
+вода -> вода́ (vs во́да)  | Речная вода холодная.
+уже -> уже́ (vs у́же)  | Новогодняя ёлка уже стоит.
+стоит -> стои́т (vs сто́ит)  | Новогодняя ёлка уже стоит.
+большую -> большу́ю (vs бо́льшую)  | Рыбак поймал большую рыбу.
+стоит -> стои́т (vs сто́ит)  | Дом стоит на склоне горы́.
+парке -> па́рке (vs парке́)  | Иди по дорожке в парке.
+еду -> е́ду (vs еду́)  | Я еду к тётке в деревню.
+коробку -> коро́бку (vs коробку́)  | Заклей коробку скотчем.
+ношу -> ношу́ (vs но́шу)  | Я всегда ношу с собой блокнот.
+стене -> стене́ (vs сте́не)  | На стене висит календарь.
+большая -> больша́я (vs бо́льшая)  | У него большая коллекция марок.
+любим -> лю́бим (vs люби́м)  | Мы любим настольные и́гры.
+строит -> стро́ит (vs строи́т)  | Ребёнок строит башню из кубиков.
+ужин -> у́жин (vs ужи́н)  | Разогрей ужин.
+после -> по́сле (vs после́)  | Он вспотел после бе́га.
+транспорт -> тра́нспорт (vs транспо́рт)  | В Москве удобный транспорт.
+транспорте -> тра́нспорте (vs транспо́рте)  | Я езжу на общественном транспорте.
+Ужин -> у́жин (vs ужи́н)  | Ужин был превосходный.
+Гости -> го́сти (vs гости́)  | Гости расходятся по домам.
+метров -> ме́тров (vs метро́в)  | До остановки сто метров.
+крыло -> крыло́ (vs кры́ло)  | У птицы сломано крыло.
+крыла -> крыла́ (vs кры́ла)  | Мы сидим у крыла самолёта.
+Вода -> вода́ (vs во́да)  | Вода с газом или без?
+Урок -> уро́к (vs у́рок)  | Урок заканчивается в три.
+урок -> уро́к (vs у́рок)  | Я пропустил урок.
+мою -> мою́ (vs мо́ю)  | Учитель оценил мою работу.
+пола -> по́ла (vs пола́)  | Подбери игрушки с пола.
+правило -> пра́вило (vs прави́ло)  | Учитель поясняет правило.
+замер -> за́мер (vs заме́р)  | Он замер от страха.
+парке -> па́рке (vs парке́)  | Мы были в национальном парке.
+запах -> за́пах (vs запа́х)  | Резкий запах.
+уже -> уже́ (vs у́же)  | Ты уже одет?
+дорога -> доро́га (vs дорога́)  | Это лесная дорога.
+дорога -> доро́га (vs дорога́)  | Здесь ровная дорога.
+Раздели -> раздели́ (vs разде́ли)  | Раздели торт на равные части.
+части -> ча́сти (vs части́)  | Раздели торт на равные части.
+минут -> мину́т (vs ми́нут)  | Очередной поезд через десять минут.
+стена -> стена́ (vs сте́на)  | Это внешняя стена до́ма.
+большая -> больша́я (vs бо́льшая)  | В гостиной большая стенка.
+уже -> уже́ (vs у́же)  | Книга уже в печати.
+пыли -> пы́ли (vs пыли́)  | На столе слой пыли.
+правил -> пра́вил (vs прави́л)  | Это нарушение правил.
+писала -> писа́ла (vs пи́сала)  | Об этом писала пресса.
+уже -> уже́ (vs у́же)  | Они встречаются уже год.
+парке -> па́рке (vs парке́)  | Они целуются в парке.
+транспорте -> тра́нспорте (vs транспо́рте)  | В общественном транспорте много людей.
+транспорта -> тра́нспорта (vs транспо́рта)  | Единый билет на все виды транспорта.
+Вода -> вода́ (vs во́да)  | Вода ледяная!
+большая -> больша́я (vs бо́льшая)  | Загрязнение воздуха — большая проблема.
+После -> по́сле (vs после́)  | После дождей было наводнение.
+продуктов -> проду́ктов (vs продукто́в)  | Возьми тележку для продуктов.
+кредит -> креди́т (vs кре́дит)  | Мы взяли кредит на машину.
+кредит -> креди́т (vs кре́дит)  | Можно купить в кредит?
+порок -> поро́к (vs по́рок)  | Бедность — не порок.
+стоит -> стои́т (vs сто́ит)  | Варенье стоит в кладовке.
+Пора -> пора́ (vs по́ра)  | Пора менять зимние шины.
+планируешь -> плани́руешь (vs планиру́ешь)  | Что ты планируешь на выходные?
+планируем -> плани́руем (vs планиру́ем)  | Мы планируем отпуск.
+душу -> ду́шу (vs душу́)  | Она вкладывает душу в работу.
+После -> по́сле (vs после́)  | После декрета она вернулась на работу.
+родам -> рода́м (vs ро́дам)  | Прилага́тельные изменяются по родам.
+После -> по́сле (vs после́)  | После этого предлога нужен родительный падеж.
+После -> по́сле (vs после́)  | После окончания школы я поступил в университет.
+мою -> мою́ (vs мо́ю)  | Примите мою благодарность.
+большая -> больша́я (vs бо́льшая)  | Это большая честь для меня.
+временная -> вре́менная (vs временна́я)  | Это была временная неудача.
+пикник -> пикни́к (vs пи́кник)  | Мы устроили пикник на поляне.
+стоит -> стои́т (vs сто́ит)  | Дом стоит на опушке ле́са.
+видно -> ви́дно (vs видно́)  | Вчера было видно комету.
+большие -> больши́е (vs бо́льшие)  | Здесь большие порции.
+после -> по́сле (vs после́)  | Пойдём в бар после работы.
+парку -> па́рку (vs парку́)  | Мы гуляем по парку.
+урок -> уро́к (vs у́рок)  | Итак, начнём урок.
+Отчего -> отчего́ (vs о́тчего)  | Отчего ты грустишь?
+отчего -> отчего́ (vs о́тчего)  | Не знаю, отчего так вышло.
+стоит -> стои́т (vs сто́ит)  | Он твёрдо стоит на ногах.
+уже -> уже́ (vs у́же)  | Зимой рано темнеет, в пять уже темно.
+уже -> уже́ (vs у́же)  | Во-пе́рвых, уже поздно.
+попали -> попа́ли (vs попали́)  | Мы попали под ливень.
+После -> по́сле (vs после́)  | После бури наступил штиль.
+бури -> бу́ри (vs бури́)  | После бури наступил штиль.
+стоит -> стои́т (vs сто́ит)  | В полдень стоит зной.
+После -> по́сле (vs после́)  | После оттепели всё замёрзло.
+Уже -> уже́ (vs у́же)  | Уже светает.
+уже -> уже́ (vs у́же)  | Они в браке уже десять лет.
+После -> по́сле (vs после́)  | После развода он уехал.
+пили -> пи́ли (vs пили́)  | В антракте мы пили кофе.
+минут -> мину́т (vs ми́нут)  | Антракт пятнадцать минут.
+пошло -> пошло́ (vs по́шло)  | Всё пошло не по сценарию.
+полю -> по́лю (vs полю́)  | Лошадь скачет по полю.
+правилам -> пра́вилам (vs прави́лам)  | Согласно правилам, здесь нельзя курить.
+лука -> лу́ка (vs лука́)  | Он хорошо стреляет из лука.
+Вода -> вода́ (vs во́да)  | Вода состоит из водорода и кислорода.
+правила -> пра́вила (vs прави́ла)  | Не нарушай правила!
+правила -> пра́вила (vs прави́ла)  | Надо соблюдать правила.
+господа -> господа́ (vs го́спода)  | Дамы и господа!
+личное -> ли́чное (vs лично́е)  | Мне нужно личное пространство.
+стоит -> стои́т (vs сто́ит)  | Веник стоит за дверью.
+ужинали -> у́жинали (vs ужина́ли)  | Мы ужинали при свечах.
+купе -> купе́ (vs ку́пе)  | Плацка́рт дешевле, чем купе.
+Дорога -> доро́га (vs дорога́)  | Дорога закрыта, есть объезд.
+уже -> уже́ (vs у́же)  | Включи фары, уже темно.
+После -> по́сле (vs после́)  | После отдыха головокружение прошло.
+ношу -> ношу́ (vs но́шу)  | Я ношу контактные линзы.
+После -> по́сле (vs после́)  | После аварии он стал инвалидом.
+После -> по́сле (vs после́)  | После обморока ему стало лучше.
+лекарство -> лека́рство (vs ле́карство)  | Терапевт выписал мне лекарство.
+После -> по́сле (vs после́)  | После наркоза хочется спать.
+вода -> вода́ (vs во́да)  | Организму нужна вода.
+большая -> больша́я (vs бо́льшая)  | Изменение климата — большая проблема.
+Вода -> вода́ (vs во́да)  | Вода из источника очень чистая.
+большая -> больша́я (vs бо́льшая)  | Это большая жертва для семьи́.
+большая -> больша́я (vs бо́льшая)  | Отсутствие воды́ — большая проблема.
+потом -> пото́м (vs по́том)  | Идите прямо, потом направо.
+потом -> пото́м (vs по́том)  | Сейчас налево, потом прямо.
+уже -> уже́ (vs у́же)  | Мысленно я уже в отпуске.
+минут -> мину́т (vs ми́нут)  | Ждать недолго, пять минут.
+почту -> по́чту (vs почту́)  | Я заодно проверю почту.
+вывожу -> вывожу́ (vs вы́вожу)  | Я вывожу собаку утром.
+гости -> го́сти (vs гости́)  | Выберись к нам в гости!
+семью -> семью́ (vs се́мью)  | Он обеспечивает всю семью.
+полагается -> полага́ется (vs пола́гается)  | Мне полагается отпуск.
+случай -> слу́чай (vs случа́й)  | У нас был подобный случай.
+Вода -> вода́ (vs во́да)  | Вода — жизненная необходимость.
+характерная -> характе́рная (vs хара́ктерная)  | Это характерная черта русских.
+После -> по́сле (vs после́)  | После длительного перерыва я вернулся.
+стоит -> стои́т (vs сто́ит)  | Велосипед стоит в сарае.
+стоит -> стои́т (vs сто́ит)  | Здесь стоит кофейный аппарат.
+После -> по́сле (vs после́)  | После еды тяжесть в желудке.
+лекарство -> лека́рство (vs ле́карство)  | Принимайте лекарство по назначению врача.
+порок -> поро́к (vs по́рок)  | Любопытство не порок.
+После -> по́сле (vs после́)  | После его ухода — пустота.
+душе -> душе́ (vs ду́ше)  | В душе пустота.
+После -> по́сле (vs после́)  | После школы я поступил в училище.
+грани -> гра́ни (vs грани́)  | Лес на грани гибели.
+коробку -> коро́бку (vs коробку́)  | Положи коробку на самый верх.
+пили -> пи́ли (vs пили́)  | Мы пили чай из самовара.
+ужину -> у́жину (vs ужи́ну)  | Купи селёдку к ужину.
+пропадал -> пропада́л (vs пропа́дал)  | Где ты пропадал?
+блюду -> блю́ду (vs блюду́)  | Соус придаёт блюду вкус.
+килограммов -> килогра́ммов (vs килограммо́в)  | Я сбросил пять килограммов.
+минут -> мину́т (vs ми́нут)  | Мои часы отстают на пять минут.
+части -> ча́сти (vs части́)  | Река разделяет город на две части.
+уже -> уже́ (vs у́же)  | Сын уже самостоятельный.
+лекарство -> лека́рство (vs ле́карство)  | Это эффективное лекарство.
+Пора -> пора́ (vs по́ра)  | Пора принять решительные меры.
+Полка -> по́лка (vs полка́)  | Полка очень пыльная.
+стоит -> стои́т (vs сто́ит)  | Во дворе стоит ржавая машина.
+Вода -> вода́ (vs во́да)  | Вода в реке мутная.
+стоит -> стои́т (vs сто́ит)  | Здесь стоит подозрительная сумка.
+Вода -> вода́ (vs во́да)  | Вода в озере неподвижная.
+душе -> душе́ (vs ду́ше)  | У меня на душе тяжко.
+провод -> про́вод (vs прово́д)  | Это медный провод.
+После -> по́сле (vs после́)  | После обеда у нас прогулка.
+стоит -> стои́т (vs сто́ит)  | Машина стоит в гараже.
+провод -> про́вод (vs прово́д)  | Не трогай провод!
+Провод -> про́вод (vs прово́д)  | Провод от зарядки сломался.
+километров -> киломе́тров (vs километро́в)  | Длина реки́ — сто километров.
+подать -> пода́ть (vs по́дать)  | Я хочу подать жалобу.
+после -> по́сле (vs после́)  | Позвони после приезда.
+парке -> па́рке (vs парке́)  | Это мой любимый уголок в парке.
+Лекарство -> лека́рство (vs ле́карство)  | Лекарство дало́ хороший эффект.
+еду -> е́ду (vs еду́)  | Я еду на конференцию в Казань.
+После -> по́сле (vs после́)  | После падения болит колено.
+Голубь -> го́лубь (vs голу́бь)  | Голубь — символ мира.
+Вода -> вода́ (vs во́да)  | Вода утоляет жажду.
+носке -> носке́ (vs но́ске)  | У тебя дыра на носке.
+второй -> второ́й (vs вто́рой)  | Наша каюта на второй палубе.
+после -> по́сле (vs после́)  | Асфальт мокрый после дождя.
+стоят -> стоя́т (vs сто́ят)  | Машины стоят вплотную.
+Пора -> пора́ (vs по́ра)  | Пора вплотную заняться ремонтом.
+Лекарство -> лека́рство (vs ле́карство)  | Лекарство противно на вкус.
+полон -> по́лон (vs поло́н)  | Стакан наполовину полон.
+дорога -> доро́га (vs дорога́)  | Вследствие аварии дорога закрыта.
+ужинаем -> у́жинаем (vs ужина́ем)  | Зачастую мы ужинаем поздно.
+стоит -> стои́т (vs сто́ит)  | Стол стоит посередине комнаты.
+дороги -> доро́ги (vs до́роги)  | Не стой посередине дороги!
+Дорога -> доро́га (vs дорога́)  | Дорога частично закрыта.
+избегает -> избега́ет (vs избе́гает)  | Он всячески избегает разговора.
+душе -> душе́ (vs ду́ше)  | На душе радостно.
+смело -> сме́ло (vs смело́)  | Говори смело!
+смело -> сме́ло (vs смело́)  | Можете смело рассчитывать на меня.
+избегает -> избега́ет (vs избе́гает)  | Он избегает меня.
+Избегайте -> избега́йте (vs избе́гайте)  | Избегайте жирной пищи.
+пищи -> пи́щи (vs пищи́)  | Избегайте жирной пищи.
+Вода -> вода́ (vs во́да)  | Вода уже кипит.
+уже -> уже́ (vs у́же)  | Вода уже кипит.
+Уже -> уже́ (vs у́же)  | Уже стемнело.
+уже -> уже́ (vs у́же)  | Ребёнок уже различает цвета́.
+вину -> вину́ (vs ви́ну)  | Он отрицает свою вину.
+белки -> белки́ (vs бе́лки)  | Отделите белки от желтков.
+Пора -> пора́ (vs по́ра)  | Пора поить лошадей.
+Лекарство -> лека́рство (vs ле́карство)  | Лекарство в порошке.
+зелени -> зе́лени (vs зелени́)  | Весной вокруг столько зелени!
+селе -> селе́ (vs се́ле)  | Бабушка живёт в селе.
+стоит -> стои́т (vs сто́ит)  | Медицина не стоит на месте.
+уха -> у́ха (vs уха́)  | У него воспаление уха.
+сели -> се́ли (vs сели́)  | Мы сели на скамью в парке.
+парке -> па́рке (vs парке́)  | Мы сели на скамью в парке.
+воде -> воде́ (vs во́де)  | Я вижу своё отражение в воде.
+ужин -> у́жин (vs ужи́н)  | На ужин свиные рёбрышки.
+поле -> по́ле (vs поле́)  | В поле пасётся баран.
+большая -> больша́я (vs бо́льшая)  | У меня большая нагрузка.
+большую -> большу́ю (vs бо́льшую)  | Не давай большую нагрузку на колено.
+стене -> стене́ (vs сте́не)  | На стене трещина.
+вину -> вину́ (vs ви́ну)  | Он эксперт по вину.
+стене -> стене́ (vs сте́не)  | На стене висит плакат.
+ужинаем -> у́жинаем (vs ужина́ем)  | Летом мы ужинаем на веранде.
+большая -> больша́я (vs бо́льшая)  | У дачи большая веранда.
+носке -> носке́ (vs но́ске)  | У тебя дырка на носке.
+уже -> уже́ (vs у́же)  | Он в отставке уже пять лет.
+видно -> ви́дно (vs видно́)  | В бинокль видно птиц.
+стене -> стене́ (vs сте́не)  | В стене небольшое отверстие.
+пустынные -> пусты́нные (vs пу́стынные)  | Ночью улицы пустынные.
+пустынный -> пусты́нный (vs пу́стынный)  | Мы нашли пустынный пляж.
+дорогой -> доро́гой (vs дорого́й)  | Давай закусим перед дорогой.
+вода -> вода́ (vs во́да)  | Из крана капает вода.
+уже -> уже́ (vs у́же)  | Вас уже обслуживают?
+пора -> пора́ (vs по́ра)  | Гаси свет, пора спать.
+правила -> пра́вила (vs прави́ла)  | Не возмущайся, это правила.
+носки -> носки́ (vs но́ски)  | Бабушка вяжет носки.
+правилам -> пра́вилам (vs прави́лам)  | Это противоречит правилам.
+уже -> уже́ (vs у́же)  | Сирень уже цветёт.
+почту -> по́чту (vs почту́)  | Я просматриваю почту.
+целую -> це́лую (vs целу́ю)  | Он выдумал целую историю.
+стоит -> стои́т (vs сто́ит)  | Цветок стоит в горшке.
+парке -> па́рке (vs парке́)  | В парке длинная аллея.
+стоит -> стои́т (vs сто́ит)  | Продавщица стоит за прилавком.
+После -> по́сле (vs после́)  | После гриппа было осложнение.
+Дорога -> доро́га (vs дорога́)  | Дорога идёт через ущелье.
+стоит -> стои́т (vs сто́ит)  | У до́ма стоит белый фургон.
+стоит -> стои́т (vs сто́ит)  | Рабочий стоит у станка.
+большая -> больша́я (vs бо́льшая)  | Это большая редкость.
+большая -> больша́я (vs бо́льшая)  | Между ними большая близость.
+большую -> большу́ю (vs бо́льшую)  | Он проявляет большую активность.
+
+# examples matched only through `also` or a short stem (check by eye)
+en: no [no] ex 1: No, thank you.
+en: no [no] ex 2: There is no milk left.
+en: no [no] ex 3: No problem at all.
+en: go [go] ex 1: I go to work by bus.
+en: go [go] ex 2: Let's go home.
+en: go [go] ex 3: Where did you go yesterday?
+en: buy [buy, boug] ex 3: We bought a new car.
+en: find [find, foun] ex 3: I found this book very useful.
+en: person [pers, peop] ex 2: There are five people in the room.
+en: do [do, did, does] ex 1: What are you doing?
+en: do [do, did, does] ex 2: I do my homework after dinner.
+en: leave [leav, left] ex 2: I left my phone at home.
+en: come [come, came, comi] ex 2: Are you coming to the party?
+en: send [send, sent] ex 2: I sent you an email.
+en: give [give, gave] ex 2: She gave me a book.
+en: stand [stan, stoo] ex 2: We stood in line for an hour.
+en: lie [lie, lyin, lay] ex 2: The cat is lying in the sun.
+en: sell [sell, sold] ex 2: I sold my old car.
+en: bicycle [bicy, bike] ex 2: Do you have a bike?
+en: I [] ex 1: I'm from Turkey.
+en: I [] ex 2: I don't know.
+en: he [he, him, his] ex 1: He's my brother.
+en: he [he, him, his] ex 2: I don't know him.
+en: she [she, her] ex 2: I'll call her.
+en: we [we, us] ex 1: We live in Moscow.
+en: we [we, us] ex 2: Come with us!
+en: they [they, them] ex 2: I haven't seen them for ages.
+en: my [my] ex 1: This is my phone.
+en: my [my] ex 2: My mother is a teacher.
+en: or [or] ex 1: Tea or coffee?
+en: or [or] ex 2: Today or tomorrow?
+en: if [if] ex 1: Come if you want.
+en: if [if] ex 2: If it rains, we'll stay home.
+en: in [in] ex 1: I live in Moscow.
+en: in [in] ex 2: The keys are in my bag.
+en: on [on] ex 1: The book is on the table.
+en: on [on] ex 2: See you on Monday.
+en: become [beco, beca] ex 1: He became a doctor.
+en: bring [brin, brou] ex 2: The waiter brought the menu.
+en: lose [lose, lost] ex 1: I lost my phone.
+en: be [be, was, will, is, are] ex 1: I was in Moscow.
+en: be [be, was, will, is, are] ex 2: It will be warm tomorrow.
+en: so [so] ex 1: I'm so tired.
+en: so [so] ex 2: It was cold, so we stayed home.
+en: TV [tv] ex 1: We watch TV in the evening.
+en: TV [tv] ex 2: Turn off the TV!
+en: wolf [wolf, wolv] ex 1: Wolves live in the forest.
+en: leaf [leaf, leav] ex 1: In autumn the leaves fall.
+en: leaf [leaf, leav] ex 2: This tree has big leaves.
+en: tooth [toot, teet] ex 2: Brush your teeth twice a day.
+en: save [save, sav] ex 2: I'm saving for a car.
+en: break [brea, brok] ex 1: Who broke the chair?
+en: break [brea, brok] ex 2: I broke my phone.
+en: win [win, won] ex 1: Our team won!
+en: wake up [wake, up, woke] ex 2: The baby woke up.
+en: joke [joke, jok] ex 1: Are you joking?
+en: joke [joke, jok] ex 2: He likes joking.
+en: move [move, mov] ex 1: We're moving to a new flat.
+en: die [died, dyin] ex 1: His grandfather died last year.
+en: die [died, dyin] ex 2: I'm dying of hunger!
+de: ja [ja] ex 1: Ja, natürlich!
+de: ja [ja] ex 2: Ja, ich komme mit.
+de: ja [ja] ex 3: Hast du Zeit? — Ja.
+de: gehen [gehe, geht, ging] ex 2: Wie geht es dir?
+de: haben [habe, habe, hast, hat] ex 2: Hast du Hunger?
+de: sein [sein, bin, ist, sind] ex 1: Ich bin müde.
+de: sein [sein, bin, ist, sind] ex 2: Das ist mein Freund.
+de: sein [sein, bin, ist, sind] ex 3: Wir sind in Berlin.
+de: wissen [wiss, weiß] ex 1: Ich weiß es nicht.
+de: wissen [wiss, weiß] ex 2: Weißt du, wo er wohnt?
+de: essen [esse, isst, aß] ex 2: Er isst kein Fleisch.
+de: helfen [helf, hilf, geho] ex 3: Danke, dass du geholfen hast.
+de: wo [wo] ex 1: Wo ist die Toilette?
+de: wo [wo] ex 2: Wo wohnst du?
+de: wo [wo] ex 3: Ich weiß nicht, wo er ist.
+de: nah [nah, nähe] ex 2: Gibt es hier in der Nähe ein Café?
+de: eins [eins, ein] ex 2: Ich habe nur einen Bruder.
+de: der Regen [rege, regn] ex 2: Es regnet schon den ganzen Tag.
+de: die Hand [hand, händ] ex 2: Wasch dir die Hände!
+de: lesen [lese, lies] ex 2: Liest du die Zeitung?
+de: hören [höre, hör] ex 2: Hörst du mich?
+de: sehen [sehe, sieh] ex 2: Siehst du das Schild dort?
+de: der Apfel [apfe, äpfe] ex 2: Diese Äpfel sind sehr süß.
+de: das Wort [wort, wört] ex 2: Ich lerne zehn neue Wörter pro Tag.
+de: anrufen [anru, ruf] ex 1: Ich rufe dich morgen an.
+de: anrufen [anru, ruf] ex 2: Ruf einen Arzt an!
+de: ankommen [anko, komm] ex 1: Der Zug kommt um zwölf an.
+de: abfahren [abfa, fähr, fahr] ex 1: Der Bus fährt in fünf Minuten ab.
+de: abfahren [abfa, fähr, fahr] ex 2: Wann fahren wir ab?
+de: nehmen [nehm, nimm] ex 1: Nimm einen Regenschirm mit.
+de: geben [gebe, gib] ex 1: Gib mir bitte das Salz.
+de: geben [gebe, gib] ex 2: Es gibt hier ein gutes Café.
+de: laufen [lauf, läuf] ex 2: Er läuft sehr schnell.
+de: waschen [wasc, wäsc] ex 2: Sie wäscht das Auto.
+de: können [könn, kann] ex 1: Kannst du mir helfen?
+de: können [könn, kann] ex 2: Ich kann nicht schwimmen.
+de: sagen [sage, sag] ex 1: Was hast du gesagt?
+de: sagen [sage, sag] ex 2: Wie sagt man das auf Russisch?
+de: mögen [möge, mag] ex 1: Ich mag dieses Lied.
+de: mögen [möge, mag] ex 2: Magst du scharfes Essen?
+de: sich ausruhen [ausr, ruh] ex 2: Ruh dich ein bisschen aus.
+de: der Baum [baum, bäum] ex 2: Im Herbst verlieren die Bäume ihre Blätter.
+de: das Ei [ei] ex 1: Zum Frühstück esse ich zwei Eier.
+de: das Ei [ei] ex 2: Ein Ei, bitte, weich gekocht.
+de: der Gast [gast, gäst] ex 1: Heute haben wir Gäste.
+de: der Sohn [sohn, söhn] ex 2: Sie haben zwei Söhne.
+de: der Reisepass [reis, pass] ex 2: Ich habe meinen Pass zu Hause vergessen.
+de: du [du, dich, dir] ex 1: Sprichst du Russisch?
+de: du [du, dich, dir] ex 2: Ich liebe dich.
+de: er [er, ihn, ihm] ex 1: Er ist mein Bruder.
+de: er [er, ihn, ihm] ex 2: Ich kenne ihn nicht.
+de: wir [wir, uns] ex 2: Komm mit uns!
+de: ihr [ihr, euch] ex 2: Ich helfe euch.
+de: in [in, im, ins] ex 1: Ich wohne in Berlin.
+de: in [in, im, ins] ex 2: Wir gehen ins Kino.
+de: die Wand [wand, wänd] ex 2: Die Wände sind sehr dünn.
+de: hoch [hoch, höch, hoh] ex 1: Das ist das höchste Gebäude.
+de: werden [werd, wird, wurd, gewo] ex 1: Er ist Arzt geworden.
+de: werden [werd, wird, wurd, gewo] ex 2: Es wird kalt.
+de: ausgehen [ausg, geh] ex 1: Gehen wir heute Abend aus?
+de: ausgehen [ausg, geh] ex 2: Bei Regen gehe ich nicht aus.
+de: erkennen [erke, erka] ex 2: Ich habe ihn an der Stimme erkannt.
+de: halten [halt, hält, halt] ex 2: Der Bus hält hier.
+de: heben [hebe, heb] ex 1: Heb den Arm.
+de: werfen [werf, wirf] ex 1: Wirf keinen Müll auf die Straße.
+de: werfen [werf, wirf] ex 2: Wirf mir den Ball!
+de: bringen [brin, brac] ex 2: Der Kellner hat die Karte gebracht.
+de: müssen [müss, muss] ex 1: Ich muss gehen.
+de: müssen [müss, muss] ex 2: Du musst dich ausruhen.
+de: dürfen [dürf, darf] ex 1: Darf ich reinkommen?
+de: dürfen [dürf, darf] ex 2: Hier darf man nicht rauchen.
+de: aufstehen [aufs, steh] ex 1: Ich stehe um sieben auf.
+de: aufstehen [aufs, steh] ex 2: Steh auf, es ist spät!
+de: so [so] ex 1: Ich bin so müde.
+de: so [so] ex 2: Mach das nicht so!
+de: das Badezimmer [bade, bad] ex 2: Wer ist im Bad?
+de: der Regenschirm [rege, schi] ex 2: Ich habe meinen Schirm vergessen.
+de: der Vogel [voge, vög] ex 2: Die Vögel fliegen nach Süden.
+de: der Wolf [wolf, wölf] ex 1: Wölfe leben im Wald.
+de: das Blatt [blat, blät] ex 1: Im Herbst fallen die Blätter.
+de: das Blatt [blat, blät] ex 2: Dieser Baum hat große Blätter.
+de: der Zahn [zahn, zähn] ex 2: Putz dir zweimal am Tag die Zähne.
+de: aufladen [aufl, lade] ex 2: Ich lade den Laptop auf.
+de: ausgeben [ausg, gebe, gege] ex 1: Ich gebe viel Geld für Kaffee aus.
+de: fahren [fahr, fähr] ex 2: Mein Vater fährt gut.
+de: fallen [fall, fäll, fall] ex 2: Es fällt Schnee.
+de: gewinnen [gewi, gewo] ex 1: Unsere Mannschaft hat gewonnen!
+de: aufräumen [aufr, räum] ex 1: Samstags räume ich die Wohnung auf.
+de: aufräumen [aufr, räum] ex 2: Räum dein Zimmer auf!
+de: sich anziehen [anzi, zieh] ex 1: Zieh dich schnell an!
+de: sich anziehen [anzi, zieh] ex 2: Heute ist es kalt, zieh dich warm an.
+de: aufwachen [aufw, wach] ex 1: Ich wache um sieben auf.
+de: aufwachen [aufw, wach] ex 2: Das Baby ist aufgewacht.
+de: einschlafen [eins, schl] ex 2: Er ist vor dem Fernseher eingeschlafen.
+de: einladen [einl, lade] ex 1: Ich lade dich zum Abendessen ein.
+de: einladen [einl, lade] ex 2: Wir sind zu einer Hochzeit eingeladen.
+de: zustimmen [zust, stim, zuge] ex 1: Ich stimme dir zu.
+de: zustimmen [zust, stim, zuge] ex 2: Sie hat zugestimmt zu helfen.
+de: umziehen [umzi, gezo, zieh] ex 1: Wir ziehen in eine neue Wohnung um.
+de: umziehen [umzi, gezo, zieh] ex 2: Sie sind nach Moskau umgezogen.
+de: bauen [baue, bau] ex 1: Hier wird ein neues Haus gebaut.
+de: bauen [baue, bau] ex 2: Die Brücke wurde letztes Jahr gebaut.
+de: aussuchen [auss, such] ex 1: Such dir aus, was du willst.
+de: aussuchen [auss, such] ex 2: Ich habe lange ein Geschenk ausgesucht.
+de: sauer [saue, saur] ex 2: Das ist ein saurer Apfel.
+de: sich vorstellen [vors, stel] ex 1: Stell dir vor: Wir sind in Moskau!
+de: sterben [ster, star, gest, stir] ex 1: Sein Opa ist letztes Jahr gestorben.
+de: anbieten [anbi, ange, biet] ex 1: Er hat mir eine Arbeit angeboten.
+de: ablehnen [able, lehn] ex 1: Er hat meine Hilfe abgelehnt.
+de: ablehnen [able, lehn] ex 2: Sie lehnt das Angebot ab.
+de: aufhören [aufh, hör , aufg] ex 1: Der Regen hat aufgehört.
+de: aufhören [aufh, hör , aufg] ex 2: Hör auf zu lachen!
+de: anfassen [anfa, fass] ex 1: Fass das nicht an, es ist heiß!
+de: anfassen [anfa, fass] ex 2: Wer hat mein Handy angefasst?
+de: abbiegen [abbi, bieg] ex 1: Biegen Sie rechts ab.
+de: ausfüllen [ausf, füll] ex 1: Füllen Sie dieses Formular aus.
+de: ausfüllen [ausf, füll] ex 2: Ich habe die Dokumente schon ausgefüllt.
+de: der Plan [plan, plän] ex 1: Was sind deine Pläne fürs Wochenende?
+de: annehmen [anne, nehm, ange] ex 1: Nehmen Sie Karten an?
+de: annehmen [anne, nehm, ange] ex 2: Sie hat das Angebot angenommen.
+de: aussehen [auss, sieh, sieh] ex 1: Du siehst gut aus!
+de: aussehen [auss, sieh, sieh] ex 2: Er sieht müde aus.
+fr: aller [alle, vais, va] ex 1: Je vais au travail en bus.
+fr: aller [alle, vais, va] ex 2: Comment ça va ?
+fr: aller [alle, vais, va] ex 3: On va au cinéma ce soir ?
+fr: venir [veni, vien] ex 1: Tu viens avec nous ?
+fr: venir [veni, vien] ex 2: Je viens de Turquie.
+fr: venir [veni, vien] ex 3: Viens ici, s'il te plaît.
+fr: avoir [avoi, ai, as, avon] ex 1: J'ai deux frères.
+fr: avoir [avoi, ai, as, avon] ex 2: Tu as faim ?
+fr: avoir [avoi, ai, as, avon] ex 3: Nous avons le temps.
+fr: être [être, suis, est, somm] ex 1: Je suis fatigué.
+fr: être [être, suis, est, somm] ex 2: C'est mon ami.
+fr: être [être, suis, est, somm] ex 3: Nous sommes à Paris.
+fr: faire [fair, fais, fait] ex 1: Qu'est-ce que tu fais ?
+fr: faire [fair, fais, fait] ex 2: Je fais la cuisine.
+fr: faire [fair, fais, fait] ex 3: Il fait froid.
+fr: savoir [savo, sais, sait] ex 1: Je ne sais pas.
+fr: savoir [savo, sais, sait] ex 2: Tu sais où il habite ?
+fr: savoir [savo, sais, sait] ex 3: Elle sait nager.
+fr: boire [boir, bois, buve] ex 1: Je bois du thé le matin.
+fr: boire [boir, bois, buve] ex 2: Qu'est-ce que vous buvez ?
+fr: boire [boir, bois, buve] ex 3: Bois plus d'eau !
+fr: acheter [ache, achè] ex 1: J'achète du pain.
+fr: aider [aide, aide, aidé] ex 3: Merci de m'avoir aidé.
+fr: cher [cher, chèr] ex 2: Paris est une ville chère.
+fr: où [où] ex 1: Où sont les toilettes ?
+fr: où [où] ex 2: Tu habites où ?
+fr: où [où] ex 3: Je ne sais pas où il est.
+fr: un [] ex 1: Un, deux, trois, partez !
+fr: un [] ex 2: J'ai une sœur et un frère.
+fr: la pluie [plui, pleu] ex 2: Il pleut depuis ce matin.
+fr: lire [lire, lis, lit] ex 2: Tu lis le journal ?
+fr: répéter [répé, répè] ex 2: Répète les mots chaque jour.
+fr: dormir [dorm, dor] ex 1: Je dors huit heures par nuit.
+fr: dormir [dorm, dor] ex 2: Le bébé dort.
+fr: payer [paye, pai] ex 2: C'est moi qui paie.
+fr: partir [part, par] ex 2: Je pars en vacances demain.
+fr: recevoir [rece, reç] ex 1: Tu as reçu mon message ?
+fr: recevoir [rece, reç] ex 2: Je reçois beaucoup d'e-mails.
+fr: se lever [leve, lèv] ex 1: Je me lève à sept heures.
+fr: pouvoir [pouv, peu] ex 1: Tu peux m'aider ?
+fr: pouvoir [pouv, peu] ex 2: Je ne peux pas venir ce soir.
+fr: dire [dire, dit, dis] ex 1: Qu'est-ce que tu as dit ?
+fr: dire [dire, dit, dis] ex 2: Comment on dit ça en russe ?
+fr: plaire [plai, plaî] ex 1: Ça te plaît ?
+fr: plaire [plai, plaî] ex 2: Cette ville me plaît beaucoup.
+fr: espérer [espé, espè] ex 1: J'espère que tu vas mieux.
+fr: espérer [espé, espè] ex 2: On espère vous revoir bientôt.
+fr: rire [rire, ri] ex 1: On a ri toute la soirée.
+fr: rire [rire, ri] ex 2: Pourquoi tu ris ?
+fr: voir [voir, voi, vu] ex 1: Je ne vois rien.
+fr: voir [voir, voi, vu] ex 2: On se voit demain !
+fr: vieux [vieu, viei] ex 1: C'est une très vieille maison.
+fr: beau [beau, bel] ex 1: Quelle belle vue !
+fr: l'œil [œil, yeux, œil] ex 1: Elle a les yeux bleus.
+fr: l'œil [œil, yeux, œil] ex 2: Ferme les yeux.
+fr: naître [naît, né] ex 1: Je suis né à Istanbul.
+fr: naître [naît, né] ex 2: Où es-tu née ?
+fr: je [je, moi, j'] ex 1: Je viens de Turquie.
+fr: je [je, moi, j'] ex 2: Je ne sais pas.
+fr: tu [tu, toi, t'] ex 1: Tu parles russe ?
+fr: tu [tu, toi, t'] ex 2: Je t'aime.
+fr: il [] ex 1: Il est mon frère.
+fr: il [] ex 2: Il pleut.
+fr: ils [ils, elle] ex 2: Elles sont sœurs.
+fr: ce [ce, cett, cet] ex 1: Cette maison est très vieille.
+fr: ce [ce, cett, cet] ex 2: J'aime ce livre.
+fr: mon [mon, ma, mes] ex 2: Ma mère est professeur.
+fr: ton [ton, ta, tes] ex 2: Où est ta sœur ?
+fr: notre [notr, nos] ex 2: Ce sont nos amis.
+fr: et [et] ex 1: Papa et maman sont à la maison.
+fr: et [et] ex 2: Un thé et un café, s'il vous plaît.
+fr: ou [ou] ex 1: Thé ou café ?
+fr: ou [ou] ex 2: Aujourd'hui ou demain ?
+fr: si [si, s'il] ex 1: Viens si tu veux.
+fr: si [si, s'il] ex 2: S'il pleut, on reste à la maison.
+fr: de [de, d', du, des] ex 1: Je viens d'Istanbul.
+fr: de [de, d', du, des] ex 2: Le livre de mon frère.
+fr: devenir [deve, devi] ex 2: Il devient tard.
+fr: sortir [sort, sors, sort] ex 2: Je ne sors pas quand il pleut.
+fr: revenir [reve, revi] ex 1: Je reviens dans une heure.
+fr: revenir [reve, revi] ex 2: Quand est-ce que tu reviens ?
+fr: se sentir [sent, sens] ex 1: Comment tu te sens ?
+fr: se sentir [sent, sens] ex 2: Je me sens bien aujourd'hui.
+fr: tenir [teni, tien] ex 1: Tiens mon sac, s'il te plaît.
+fr: tenir [teni, tien] ex 2: Il tient l'enfant par la main.
+fr: mettre [mett, mets, mis] ex 1: Mets la tasse sur la table.
+fr: mettre [mett, mets, mis] ex 2: Mets ton manteau, il fait froid.
+fr: jeter [jete, jett] ex 1: Ne jette pas tes déchets dans la rue.
+fr: jeter [jete, jett] ex 2: Jette-moi le ballon !
+fr: devoir [devo, dois, doit] ex 1: Je dois partir.
+fr: devoir [devo, dois, doit] ex 2: Tu dois te reposer.
+fr: il y a [y] ex 1: Je suis arrivé il y a deux ans.
+fr: il y a [y] ex 2: Il y a un problème.
+fr: la publicité [publ, pub] ex 2: J'ai vu une pub dans le métro.
+fr: louer [loue, lou] ex 2: On a loué une voiture.
+fr: doux [doux, douc] ex 2: Elle a une voix douce.
+fr: mourir [mour, mort, meur] ex 1: Son grand-père est mort l'année dernière.
+fr: mourir [mour, mort, meur] ex 2: Je meurs de faim !
+fr: créer [crée, créé] ex 2: Il a créé sa propre entreprise.
+fr: mener [mene, mène] ex 1: Ce chemin mène à la mer.
+fr: mener [mene, mène] ex 2: Elle mène une équipe de dix personnes.
+fr: servir [serv, serv, sert] ex 2: À quoi ça sert ?
+fr: vif [vif, vive] ex 1: Elle aime les couleurs vives.
+es: sí [sí] ex 1: Sí, claro.
+es: sí [sí] ex 2: Sí, voy contigo.
+es: sí [sí] ex 3: ¡Ella dijo que sí!
+es: no [no] ex 1: No, gracias.
+es: no [no] ex 2: No es verdad.
+es: no [no] ex 3: No tengo tiempo.
+es: ir [ir, voy, vamo, vas] ex 1: Voy al trabajo en autobús.
+es: ir [ir, voy, vamo, vas] ex 2: ¿Vamos al cine esta noche?
+es: ir [ir, voy, vamo, vas] ex 3: ¿Adónde vas?
+es: venir [veni, vien, veng, ven] ex 1: ¿Vienes con nosotros?
+es: venir [veni, vien, veng, ven] ex 2: Vengo de Turquía.
+es: venir [veni, vien, veng, ven] ex 3: Ven aquí, por favor.
+es: tener [tene, teng, tien, tene] ex 1: Tengo dos hermanos.
+es: tener [tene, teng, tien, tene] ex 2: ¿Tienes hambre?
+es: ser [ser, soy, es, somo] ex 1: Soy de Estambul.
+es: ser [ser, soy, es, somo] ex 2: Es mi mejor amigo.
+es: ser [ser, soy, es, somo] ex 3: Somos estudiantes.
+es: estar [esta, esto, está, esta] ex 1: Estoy cansado.
+es: estar [esta, esto, está, esta] ex 2: ¿Dónde está el baño?
+es: entender [ente, enti, enti] ex 1: No entiendo.
+es: entender [ente, enti, enti] ex 2: ¿Me entiendes?
+es: entender [ente, enti, enti] ex 3: Ahora lo entiendo todo.
+es: saber [sabe, sé, sabe, sabe] ex 1: No lo sé.
+es: beber [bebe, bebo, bebe] ex 1: Bebo café por la mañana.
+es: vivir [vivi, vivo, vive, vive] ex 1: Vivo en Estambul.
+es: vivir [vivi, vivo, vive, vive] ex 2: ¿Dónde vives?
+es: vivir [vivi, vivo, vive, vive] ex 3: Viven cerca del mar.
+es: malo [malo, mal, mala] ex 1: Hace mal tiempo.
+es: malo [malo, mal, mala] ex 2: Es una mala idea.
+es: caro [caro, cara] ex 2: Madrid es una ciudad cara.
+es: uno [uno, un] ex 2: Tengo un hermano y una hermana.
+es: la lluvia [lluv, llue] ex 2: Llueve desde esta mañana.
+es: frío [frío, fría] ex 3: El agua está demasiado fría.
+es: leer [leer, lee] ex 2: ¿Lees el periódico?
+es: escuchar [escu, escú] ex 2: Escúchame, por favor.
+es: encontrar [enco, encu] ex 1: No encuentro mis llaves.
+es: recordar [reco, recu] ex 1: ¿Me recuerdas?
+es: recordar [reco, recu] ex 2: Recuerdo bien ese día.
+es: repetir [repe, repi] ex 2: Repite las palabras cada día.
+es: el té [té] ex 1: ¿Quieres un té?
+es: el té [té] ex 2: Tomo el té sin azúcar.
+es: pensar [pens, pien] ex 1: Pienso que tienes razón.
+es: pensar [pens, pien] ex 2: ¿En qué piensas?
+es: hacer [hace, hag, hac, hech] ex 2: Hago los deberes después de cenar.
+es: querer [quer, quie] ex 1: Te quiero.
+es: querer [quer, quie] ex 2: Quiero un café, por favor.
+es: dormir [dorm, duer, durm] ex 1: Duermo ocho horas.
+es: dormir [dorm, duer, durm] ex 2: El bebé está durmiendo.
+es: jugar [juga, jueg] ex 1: Los niños juegan al fútbol.
+es: pagar [paga, pag] ex 2: Hoy pago yo.
+es: abrir [abri, abr] ex 2: La tienda abre a las nueve.
+es: cerrar [cerr, cier] ex 1: Cierra la ventana, por favor.
+es: cerrar [cerr, cier] ex 2: El museo cierra a las seis.
+es: empezar [empe, empi] ex 1: La clase empieza a las diez.
+es: salir [sali, sal] ex 1: El autobús sale en cinco minutos.
+es: enviar [envi, enví] ex 1: Envíame las fotos.
+es: dar [dar, da, dio] ex 1: Dame la mano.
+es: dar [dar, da, dio] ex 2: Me dio un libro.
+es: levantarse [leva, levá] ex 2: Levántese, por favor.
+es: sentarse [sent, sién, sien] ex 1: Siéntese, por favor.
+es: acostarse [acos, acue] ex 1: Me acuesto a las once.
+es: lavar [lava, lav, láv] ex 1: Lávate las manos antes de comer.
+es: lavar [lava, lav, láv] ex 2: Yo lavo los platos.
+es: poder [pode, pued] ex 1: ¿Puedes ayudarme?
+es: poder [pode, pued] ex 2: No puedo ir esta noche.
+es: decir [deci, dij, dic] ex 1: ¿Qué has dicho?
+es: decir [deci, dij, dic] ex 2: ¿Cómo se dice esto en ruso?
+es: creer [cree, cre] ex 1: No te creo.
+es: creer [cree, cre] ex 2: Creo que va a llover.
+es: contar [cont, cuén, cuen] ex 1: Cuéntame tu viaje.
+es: contar [cont, cuén, cuen] ex 2: El niño cuenta hasta diez.
+es: costar [cost, cues] ex 1: ¿Cuánto cuesta?
+es: costar [cost, cues] ex 2: Las entradas cuestan veinte euros.
+es: reír [reír, reí, rí] ex 1: Nos reímos toda la noche.
+es: reír [reír, reí, rí] ex 2: ¿Por qué te ríes?
+es: ver [ver, ve] ex 1: No veo nada.
+es: ver [ver, ve] ex 2: ¿Vemos una película?
+es: la nieve [niev, nev] ex 2: ¡Está nevando!
+es: rico [rico, rica] ex 1: La sopa está muy rica.
+es: ya [ya] ex 1: Ya he comido.
+es: ya [ya] ex 2: Ya es tarde.
+es: nacer [nace, nac] ex 1: Nací en Estambul.
+es: nacer [nace, nac] ex 2: ¿Dónde naciste?
+es: el jefe [jefe, jefa] ex 2: Pregunta a la jefa.
+es: yo [yo, me] ex 1: Yo soy de Turquía.
+es: yo [yo, me] ex 2: Yo no sé.
+es: tú [tú, te] ex 1: ¿Tú hablas ruso?
+es: tú [tú, te] ex 2: Te quiero.
+es: él [él, lo] ex 1: Él es mi hermano.
+es: él [él, lo] ex 2: No lo conozco.
+es: ella [ella, la] ex 2: La llamo mañana.
+es: vosotros [voso, os] ex 2: Os ayudo yo.
+es: usted [uste, le] ex 2: ¿Puedo ayudarle?
+es: ellos [ello, ella] ex 2: Ellas son hermanas.
+es: este [este, esta] ex 1: Esta casa es muy vieja.
+es: ese [ese, esa] ex 2: Quiero esa chaqueta.
+es: mi [mi] ex 1: Este es mi móvil.
+es: mi [mi] ex 2: Mis padres viven aquí.
+es: tu [tu] ex 1: ¿Es tu bolso?
+es: tu [tu] ex 2: ¿Dónde está tu hermano?
+es: otro [otro, otra] ex 1: ¿Tiene otra talla?
+es: otro [otro, otra] ex 2: La otra puerta, por favor.
+es: y [y] ex 1: Mamá y papá están en casa.
+es: y [y] ex 2: Un té y un café, por favor.
+es: o [o] ex 1: ¿Té o café?
+es: o [o] ex 2: ¿Hoy o mañana?
+es: si [si] ex 1: Ven si quieres.
+es: si [si] ex 2: Si llueve, nos quedamos en casa.
+es: en [en] ex 1: Vivo en Madrid.
+es: en [en] ex 2: Las llaves están en la mesa.
+es: de [de, del] ex 1: Soy de Estambul.
+es: de [de, del] ex 2: El libro de mi hermano.
+es: raro [raro, rar] ex 2: Es una persona rara.
+es: hacerse [hace, hizo, hace] ex 1: Se hizo médico.
+es: volver [volv, vuel] ex 1: Vuelvo en una hora.
+es: volver [volv, vuel] ex 2: ¿Cuándo vuelves a casa?
+es: notar [nota, not] ex 1: No noté el error.
+es: oír [oír, oig, oíd, oy] ex 1: No te oigo.
+es: oír [oír, oig, oíd, oy] ex 2: ¿Has oído la noticia?
+es: sentir [sent, sien] ex 1: ¿Cómo te sientes?
+es: sentir [sent, sien] ex 2: Hoy me siento bien.
+es: seguir [segu, sig] ex 1: Sigue, por favor.
+es: intentar [inte, inté] ex 2: Inténtalo otra vez.
+es: poner [pone, pon, pues] ex 1: Pon la taza en la mesa.
+es: poner [pone, pon, pues] ex 2: ¿Dónde has puesto las llaves?
+es: tirar [tira, tír, tir] ex 1: No tires basura en la calle.
+es: tirar [tira, tír, tir] ex 2: ¡Tírame la pelota!
+es: dejar [deja, déj, dej] ex 1: Dejé el paraguas en el café.
+es: dejar [deja, déj, dej] ex 2: ¡Déjame en paz!
+es: traer [trae, trá, traj] ex 1: Tráeme agua, por favor.
+es: traer [trae, trá, traj] ex 2: El camarero trajo la carta.
+es: perder [perd, pier] ex 2: ¡No pierdas las entradas!
+es: deber [debe, deb] ex 1: Debo irme.
+es: ruso [ruso, rus] ex 2: Me gusta la comida rusa.
+es: sano [sano, san] ex 2: Es comida sana.
+es: caerse [caer, caig, cae] ex 1: ¡Cuidado, no te caigas!
+es: caerse [caer, caig, cae] ex 2: Cae la nieve.
+es: romper [romp, rot] ex 1: ¿Quién ha roto la silla?
+es: romper [romp, rot] ex 2: He roto el móvil.
+es: vestirse [vest, víst] ex 1: ¡Vístete rápido!
+es: vestirse [vest, víst] ex 2: Hace frío, vístete bien.
+es: dormirse [dorm, durm] ex 2: Se durmió delante de la tele.
+es: besar [besa, bes] ex 2: La besó.
+es: abrazar [abra, abrá] ex 1: ¡Abrázame!
+es: dibujar [dibu, dibú] ex 2: Dibújame una casa.
+es: elegir [eleg, elig] ex 1: Elige lo que quieras.
+es: duro [duro, dur] ex 2: La cama es demasiado dura.
+es: seco [seco, sec] ex 1: La ropa ya está seca.
+es: feo [feo, fe] ex 1: ¡Qué casa tan fea!
+es: feo [feo, fe] ex 2: Es una chaqueta fea.
+es: pasar [pasa, pasó, pase] ex 2: ¿Qué pasó ayer?
+es: morir [mori, muri, muer] ex 1: Su abuelo murió el año pasado.
+es: morir [mori, muri, muer] ex 2: ¡Me muero de hambre!
+es: usar [usar, uso] ex 2: Uso esta aplicación todos los días.
+es: oler [oler, huel] ex 1: Aquí huele muy bien.
+es: oler [oler, huel] ex 2: ¿A qué huele?
+es: crear [crea, creó] ex 2: Creó su propia empresa.
+es: tocar [toca, toqu] ex 1: ¡No toques, está caliente!
+es: girar [gira, gire] ex 1: Gire a la derecha.
+es: girar [gira, gire] ex 2: En el semáforo, gire a la izquierda.
+es: subir [subi, subi, sube] ex 2: Los precios suben.
+es: informar [info, infó, info] ex 1: Infórmame cuando llegues.
+es: sacar [saca, sacó, saqu] ex 1: Sacó el móvil del bolsillo.
+es: sacar [saca, sacó, saqu] ex 2: Saqué buena nota.
+es: servir [serv, sirv, sirv] ex 1: ¿Para qué sirve esto?
+es: servir [serv, sirv, sirv] ex 2: Sirven el desayuno hasta las diez.
+es: colgar [colg, cuel, cuel] ex 1: Cuelga tu chaqueta aquí.
+es: colgar [colg, cuel, cuel] ex 2: No me cuelgues, por favor.
+es: moverse [move, muev] ex 1: ¡No te muevas!
+es: vivo [vivo, viva] ex 2: Es una ciudad muy viva.
+it: sì [sì] ex 1: Sì, certo!
+it: sì [sì] ex 2: Sì, vengo con te.
+it: sì [sì] ex 3: Ha detto di sì!
+it: no [no] ex 1: No, grazie.
+it: no [no] ex 2: No, non è vero.
+it: no [no] ex 3: Ha risposto di no.
+it: andare [anda, vado, andi, vai] ex 1: Vado al lavoro in autobus.
+it: andare [anda, vado, andi, vai] ex 2: Andiamo al cinema stasera?
+it: andare [anda, vado, andi, vai] ex 3: Dove vai?
+it: venire [veni, vien, veng] ex 1: Vieni con noi?
+it: venire [veni, vien, veng] ex 2: Vengo dalla Turchia.
+it: venire [veni, vien, veng] ex 3: Vieni qui, per favore.
+it: avere [aver, ho, hai, abbi] ex 1: Ho due fratelli.
+it: avere [aver, ho, hai, abbi] ex 2: Hai fame?
+it: avere [aver, ho, hai, abbi] ex 3: Non abbiamo tempo.
+it: essere [esse, sono, è, siam] ex 1: Sono stanco.
+it: essere [esse, sono, è, siam] ex 2: È il mio migliore amico.
+it: essere [esse, sono, è, siam] ex 3: Siamo a Roma.
+it: fare [fare, fai, facc, fa] ex 1: Cosa fai?
+it: fare [fare, fai, facc, fa] ex 2: Faccio i compiti.
+it: fare [fare, fai, facc, fa] ex 3: Fa freddo oggi.
+it: sapere [sape, so, sai, sa] ex 1: Non lo so.
+it: sapere [sape, so, sai, sa] ex 2: Sai dove abita?
+it: sapere [sape, so, sai, sa] ex 3: Lei sa nuotare molto bene.
+it: bere [bere, bevo, bevi] ex 1: Bevo il caffè la mattina.
+it: bere [bere, bevo, bevi] ex 3: Bevi più acqua!
+it: caro [caro, cara] ex 2: Milano è una città cara.
+it: dove [dove, dov] ex 1: Dov'è il bagno?
+it: uno [uno, un] ex 2: Ho un fratello e una sorella.
+it: la pioggia [piog, piov] ex 2: Piove da stamattina.
+it: la mano [mano, mani] ex 2: Lavati le mani!
+it: la mela [mela, mele] ex 2: Queste mele sono molto dolci.
+it: il tè [tè] ex 1: Vuoi un tè?
+it: il tè [tè] ex 2: Bevo il tè senza zucchero.
+it: la cena [cena, cen] ex 2: Ceniamo alle otto.
+it: amare [amar, am] ex 1: Ti amo.
+it: amare [amar, am] ex 2: Amiamo questa città.
+it: pagare [paga, pag] ex 2: Oggi pago io.
+it: aprire [apri, apr] ex 2: Il negozio apre alle nove.
+it: dare [dare, da] ex 1: Dammi la mano.
+it: dare [dare, da] ex 2: Mi ha dato un libro.
+it: alzarsi [alza, alz] ex 1: Mi alzo alle sette.
+it: alzarsi [alza, alz] ex 2: Si alzi, per favore.
+it: sedersi [sede, sied] ex 1: Si sieda, prego.
+it: lavare [lava, lav] ex 2: Lavo io i piatti.
+it: potere [pote, puo, poss] ex 1: Puoi aiutarmi?
+it: potere [pote, puo, poss] ex 2: Stasera non posso venire.
+it: dire [dire, dett, dic] ex 1: Cosa hai detto?
+it: dire [dire, dett, dic] ex 2: Come si dice in russo?
+it: ridere [ride, rid, ris] ex 1: Abbiamo riso tutta la sera.
+it: ridere [ride, rid, ris] ex 2: Perché ridi?
+it: vedere [vede, ved] ex 1: Non vedo niente.
+it: vedere [vede, ved] ex 2: Ci vediamo domani!
+it: lì [lì] ex 1: La stazione è lì.
+it: lì [lì] ex 2: Sei mai stato lì?
+it: cosa [cosa, cos] ex 1: Cos'è questo?
+it: l'anno [anno, anni] ex 2: Abito qui da due anni.
+it: l'ora [ora, ore] ex 2: Il volo dura tre ore.
+it: nero [nero, ner] ex 2: Mi piace la giacca nera.
+it: la neve [neve, nev] ex 2: Nevica!
+it: bello [bell, bel] ex 2: Oggi fa bel tempo.
+it: l'uovo [uovo, uov] ex 1: A colazione mangio due uova.
+it: l'uovo [uovo, uov] ex 2: Compra una dozzina di uova.
+it: nascere [nasc, nat] ex 1: Sono nato a Istanbul.
+it: nascere [nasc, nat] ex 2: Dove sei nata?
+it: mille [mill, migl] ex 2: Qui ci sono migliaia di libri.
+it: io [io, mi, me] ex 1: Io sono turco.
+it: io [io, mi, me] ex 2: Io non lo so.
+it: tu [tu, ti, te] ex 1: Tu parli russo?
+it: tu [tu, ti, te] ex 2: Ti amo.
+it: lui [lui, lo] ex 2: Non lo conosco.
+it: voi [voi, vi] ex 2: Vi aiuto io.
+it: mio [mio, mia, miei] ex 2: Mia madre è insegnante.
+it: tuo [tuo, tua] ex 1: È la tua borsa?
+it: e [e] ex 1: Mamma e papà sono a casa.
+it: e [e] ex 2: Un tè e un caffè, per favore.
+it: ma [ma] ex 1: Sono stanco ma felice.
+it: ma [ma] ex 2: È caro, ma è bello.
+it: o [o] ex 1: Tè o caffè?
+it: o [o] ex 2: Oggi o domani?
+it: se [] ex 1: Vieni se vuoi.
+it: se [] ex 2: Se piove, restiamo a casa.
+it: in [in] ex 1: Abito in Italia.
+it: in [in] ex 2: Le chiavi sono in borsa.
+it: su [su, sul] ex 1: Il libro è sul tavolo.
+it: su [su, sul] ex 2: Un libro sulla guerra.
+it: da [da, dal] ex 1: Vengo da Istanbul.
+it: da [da, dal] ex 2: Vado dal medico.
+it: la cosa [cosa, cose] ex 2: Ho imparato tante cose.
+it: il muro [muro, muri] ex 2: I muri sono molto sottili.
+it: vero [vero, ver] ex 2: È una storia vera.
+it: uscire [usci, esc] ex 2: Non esco quando piove.
+it: tenere [tene, tien] ex 1: Tieni la mia borsa, per favore.
+it: tenere [tene, tien] ex 2: Tiene il bambino per mano.
+it: mettere [mett, mess] ex 2: Dove hai messo le chiavi?
+it: perdere [perd, pers] ex 1: Ho perso il telefono.
+it: dovere [dove, dev] ex 1: Devo andare.
+it: dovere [dove, dev] ex 2: Devi riposare.
+it: il dito [dito, dita] ex 2: La mano ha cinque dita.
+it: fa [fa] ex 1: Sono arrivato due anni fa.
+it: fa [fa] ex 2: È successo tanto tempo fa.
+it: l'orso [orso, ors] ex 2: Gli orsi amano il miele.
+it: il lupo [lupo, lup] ex 1: I lupi vivono nel bosco.
+it: spendere [spen, spes] ex 2: Ha speso tutti i soldi.
+it: volare [vola, vol] ex 2: Domani voliamo a Mosca.
+it: rompere [romp, rott] ex 1: Chi ha rotto la sedia?
+it: rompere [romp, rott] ex 2: Ho rotto il telefono.
+it: vincere [vinc, vint] ex 1: La nostra squadra ha vinto!
+it: morire [mori, mort, muoi] ex 1: Suo nonno è morto l'anno scorso.
+it: morire [mori, mort, muoi] ex 2: Muoio di fame!
+it: offrire [offr, offe] ex 1: Mi ha offerto un lavoro.
+it: usare [usar, uso] ex 2: Uso questa app ogni giorno.
+it: smettere [smet, smes] ex 1: Ha smesso di piovere.
+it: girare [gira, giri] ex 1: Giri a destra.
+it: girare [gira, giri] ex 2: Al semaforo giri a sinistra.
+it: vivo [vivo, viva] ex 2: È una città molto viva.
+it: ex [ex] ex 1: È il mio ex collega.
+it: ex [ex] ex 2: Lei è amica del suo ex marito.
+it: raro [raro, rari] ex 2: Questi momenti sono rari.

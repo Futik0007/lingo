@@ -1,0 +1,10 @@
+build/
+*.xcodeproj/xcuserdata/
+.DS_Store
+content/raw/
+content/__pycache__/
+tools/speech/render
+tools/speech/*.caf
+tools/speech/*.wav
+__pycache__/
+*.xcodeproj/

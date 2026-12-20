@@ -1,0 +1,9 @@
+[
+{"w":"закрытый","pos":"adj","lvl":"A2","t":["city","daily"],"tr":"kapalı","en":"closed","ex":[["Магазин закрыт.","Mağaza kapalı.","The shop is closed."],["Дверь была закрыта.","Kapı kapalıydı.","The door was closed."]],"also":["закрыт","закрыта"]},
+{"w":"сломанный","stress":"сло{A}манный","pos":"adj","lvl":"B1","t":["home","tech"],"tr":"bozuk, kırık","en":"broken","ex":[["Это сломанный стул.","Bu kırık bir sandalye.","It's a broken chair."],["Выбрось сломанные игрушки.","Kırık oyuncakları at.","Throw away the broken toys."]],"also":["сломанные"]},
+{"w":"включённый","pos":"adj","lvl":"B1","t":["tech","home"],"tr":"açık (cihaz)","en":"switched on","ex":[["Свет включён.","Işık açık.","The light is on."],["Не оставляй включённый утюг!","Ütüyü açık bırakma!","Don't leave the iron on!"]],"also":["включён"]},
+{"w":"кривой","pos":"adj","lvl":"B1","t":["daily"],"tr":"eğri","en":"crooked","ex":[["Картина висит криво.","Tablo eğri asılı.","The picture is hanging crooked."],["Это кривая линия.","Bu eğri bir çizgi.","It's a crooked line."]],"also":["криво","кривая"]},
+{"w":"треугольный","pos":"adj","lvl":"B1","t":["daily","numbers"],"tr":"üçgen (sıfat)","en":"triangular","ex":[["У крыши треугольная форма.","Çatının üçgen biçimi var.","The roof is triangular."],["Это треугольный стол.","Bu üçgen bir masa.","It's a triangular table."]],"also":["треугольная"]},
+{"w":"густой","pos":"adj","lvl":"B1","t":["nature","food"],"tr":"yoğun, gür, koyu","en":"thick, dense","ex":[["У неё густые волосы.","Saçları gür.","She has thick hair."],["Это густой лес.","Bu sık bir orman.","It's a dense forest."]],"also":["густые"]},
+{"w":"шершавый","pos":"adj","lvl":"B2","t":["daily"],"tr":"pürüzlü","en":"rough","ex":[["У кошки шершавый язык.","Kedinin dili pürüzlü.","A cat has a rough tongue."],["Стена шершавая.","Duvar pürüzlü.","The wall is rough."]],"also":["шершавая"]}
+]
