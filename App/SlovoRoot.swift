@@ -7,6 +7,8 @@ struct SlovoRootView: View {
     @Bindable var model: AppModel
     /// Set by a host app (Fuad Player): shows a close button that returns to the host.
     var onClose: (() -> Void)?
+    /// The standalone app follows the Appearance setting; inside Fuad Player the host's dark look stays.
+    var appliesColorScheme = true
 
     var body: some View {
         NavigationStack {
@@ -26,7 +28,7 @@ struct SlovoRootView: View {
         }
         .environment(model)
         .tint(Brand.teal)
-        .preferredColorScheme(model.settings.appearance.colorScheme)
+        .preferredColorScheme(appliesColorScheme ? model.settings.appearance.colorScheme : nil)
         .sheet(item: $model.detailWord) { word in
             WordDetailView(word: word)
                 .environment(model)
