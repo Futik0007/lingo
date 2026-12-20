@@ -3,6 +3,12 @@
 Kişisel iOS kelime uygulaması + ana ekran widget'ı (Rusça öncelikli; en/de/fr/es/it, çeviri dili Türkçe).
 Uygulamanın içindeki adı **Slovo** (bundle `com.fuad.slovo`, App Group `group.com.fuad.slovo`).
 
+> **2026-12-20:** Slovo artık **Fuad Player'ın içinde** kullanılıyor (ücretsiz Apple ID'nin 3 uygulama sınırı yüzünden):
+> Fuad Player'ın CI'ı bu repoyu `slovo/` olarak çekip Slovo sekmesini ve widget'ını derliyor. Bu reponun kendi IPA'sı
+> yalnızca Swift 6 derleme kontrolü ve gerekirse ayrı kullanım için. Slovo'yu değiştirince: buraya push, sonra
+> `gh workflow run build.yml -R Futik0007/fuad-player`. Ortak giriş noktaları: `App/SlovoRoot.swift`
+> (`SlovoRootView`, `SlovoLifecycle`, `SlovoNotifications`); gömülü derlemede `SLOVO_EMBEDDED` tanımlı.
+
 ## Çalışma düzeni (Fuad Player ile aynı)
 
 - **Tüm iş bu GitHub reposunda.** Mac'teki `~/Lingo` klasörü eski çalışma kopyası; oraya yazılmaz.
