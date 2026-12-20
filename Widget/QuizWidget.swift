@@ -6,7 +6,7 @@ import WidgetKit
 
 struct QuizEntry: TimelineEntry {
     let date: Date
-    let settings: AppSettings
+    let settings: SlovoSettings
     let quiz: QuizCardModel?
     var knownCount = 0
 }
@@ -21,7 +21,7 @@ struct QuizCardModel: Sendable {
     let best: Int
     let today: Int
     let demoted: Bool
-    let settings: AppSettings
+    let settings: SlovoSettings
 
     var recall: Bool { mode == .recall }
     var listen: Bool { mode == .listen }
@@ -73,7 +73,7 @@ struct QuizCardModel: Sendable {
     func bestLine(_ best: Int) -> String { lang.text("En iyi seri \(best)", "Best streak \(best)") }
     var footer: String { lang.text("Yanlış cevap kelimeyi tekrara gönderir", "A wrong answer sends the word back to review") }
 
-    init?(round: QuizRound, picked: Int?, demoted: Bool, state: LearningState, settings: AppSettings) {
+    init?(round: QuizRound, picked: Int?, demoted: Bool, state: LearningState, settings: SlovoSettings) {
         let db = ContentDB.shared
         guard let word = db.word(round.wordID) else { return nil }
         let options = round.options.compactMap(db.word)
@@ -90,7 +90,7 @@ struct QuizCardModel: Sendable {
     }
 
     /// For the widget gallery.
-    static func sample(_ settings: AppSettings) -> QuizCardModel? {
+    static func sample(_ settings: SlovoSettings) -> QuizCardModel? {
         let words = ContentDB.shared.words(in: settings.target).filter(\.essential).prefix(3)
         guard words.count == 3 else { return nil }
         var state = LearningState()

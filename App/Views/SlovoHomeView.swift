@@ -1,6 +1,6 @@
 import SwiftUI
 
-struct HomeView: View {
+struct SlovoHomeView: View {
     @Environment(AppModel.self) private var model
     @State private var showJourney = false
 
@@ -32,7 +32,7 @@ struct HomeView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                NavigationLink { SettingsView() } label: { Image(systemName: "gearshape.fill") }
+                NavigationLink { SlovoSettingsView() } label: { Image(systemName: "gearshape.fill") }
             }
         }
         .refreshable { model.refresh() }

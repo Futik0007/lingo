@@ -169,9 +169,9 @@ enum Engine {
 
     // MARK: Core logic (pure functions over the state)
 
-    static func interval(_ settings: AppSettings) -> TimeInterval { TimeInterval(settings.refreshHours) * 3600 }
+    static func interval(_ settings: SlovoSettings) -> TimeInterval { TimeInterval(settings.refreshHours) * 3600 }
 
-    static func resolve(_ state: inout LearningState, now: Date, settings: AppSettings) {
+    static func resolve(_ state: inout LearningState, now: Date, settings: SlovoSettings) {
         // A learned word can be on screen: it came back as a check (`knownCheckDays`).
         let valid = state.currentWordID.flatMap(db.word)?.lang == settings.target
         guard valid else {
@@ -190,7 +190,7 @@ enum Engine {
         if state.currentSince > now { state.currentSince = now }
     }
 
-    static func advance(_ state: inout LearningState, now: Date, settings: AppSettings) {
+    static func advance(_ state: inout LearningState, now: Date, settings: SlovoSettings) {
         guard let id = pick(state, now: now, settings: settings) else { return }
         state.pickCount += 1
         // A due review that is shown but not marked comes back tomorrow (the widget may have rotated past it
@@ -229,7 +229,7 @@ enum Engine {
     static let seenDays: Double = 14
 
     /// Reviews that are due come back about every third word; otherwise the best new word.
-    static func pick(_ state: LearningState, now: Date, settings: AppSettings) -> Int? {
+    static func pick(_ state: LearningState, now: Date, settings: SlovoSettings) -> Int? {
         let recent = Set(state.history.prefix(12).map(\.wordID))
         // The widget changes words on a timer even when nobody looks. A word shown that way, with no tap on it,
         // may come back after two days; one the user did something with stays away for two weeks.
@@ -288,7 +288,7 @@ enum Engine {
     }
 
     /// New-word order for the user's level and interests.
-    static func ranked(_ settings: AppSettings) -> [Int] {
+    static func ranked(_ settings: SlovoSettings) -> [Int] {
         let weights = settings.topicWeights
         let maxWeight = max(weights.values.max() ?? 1, 1)
         let scored: [(Int, Double)] = db.words(in: settings.target).compactMap { w in

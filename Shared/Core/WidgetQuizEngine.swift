@@ -23,12 +23,12 @@ enum WidgetQuizEngine {
     // MARK: State
 
     /// Which language and level the quiz is made for.
-    static func key(_ settings: AppSettings) -> String { "\(settings.target.rawValue)-\(settings.level.rawValue)" }
+    static func key(_ settings: SlovoSettings) -> String { "\(settings.target.rawValue)-\(settings.level.rawValue)" }
 
     /// Brings the quiz up to date: a question for the current language, and the next one once the answer's pause ended.
     /// A new language or level starts the quiz over: new question, streak and pending second tries cleared
     /// (the best streak and today's ring stay; they count the user's effort, not this quiz).
-    static func resolve(_ state: inout LearningState, settings: AppSettings, now: Date = .now) {
+    static func resolve(_ state: inout LearningState, settings: SlovoSettings, now: Date = .now) {
         if state.quizDay != dayKey(now) {
             state.quizDay = dayKey(now)
             state.quizToday = 0

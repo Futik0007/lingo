@@ -30,6 +30,9 @@ final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
     /// process there. The speech log showed that a suspended app woken by a widget tap can't open the audio
     /// session (561015905, cannotStartPlaying), while a freshly launched one always could.
     static var backgroundIdleHandler: (() -> Void)?
+    /// Set by a host app that plays its own audio (Fuad Player): while it returns true the voice uses the
+    /// host's audio session as it is, instead of switching it to spoken audio mixed with others.
+    static var keepsHostSession: () -> Bool = { false }
     private var idleGeneration = 0
 
     /// The app went to the background: without this, a suspended app would wait there with an audio session
@@ -258,7 +261,8 @@ final class Speaker: NSObject, AVSpeechSynthesizerDelegate {
         let session = AVAudioSession.sharedInstance()
         for attempt in 1...2 {
             do {
-                if session.category != .playback || session.mode != .spokenAudio || !session.categoryOptions.contains(.mixWithOthers) {
+                if !Self.keepsHostSession(),
+                   session.category != .playback || session.mode != .spokenAudio || !session.categoryOptions.contains(.mixWithOthers) {
                     try session.setCategory(.playback, mode: .spokenAudio, options: [.mixWithOthers])
                 }
                 try session.setActive(true)

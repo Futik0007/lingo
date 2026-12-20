@@ -2,7 +2,7 @@ import SwiftUI
 import AVFoundation
 import UserNotifications
 
-struct SettingsView: View {
+struct SlovoSettingsView: View {
     @Environment(AppModel.self) private var model
     @State private var showLevel = false
     @State private var showPersonalization = false
@@ -145,7 +145,7 @@ struct SettingsView: View {
                 }
                 LabeledPicker(title: "Stil", selection: $model.settings.widgetStyle, options: WidgetStyle.allCases) { $0.title }
                 LabeledPicker(title: "Görünüm", selection: $model.settings.widgetAppearance, options: AppearanceMode.allCases) { $0.title }
-                LabeledPicker(title: "Yenileme aralığı (saat)", selection: $model.settings.refreshHours, options: AppSettings.refreshOptions) { "\($0)" }
+                LabeledPicker(title: "Yenileme aralığı (saat)", selection: $model.settings.refreshHours, options: SlovoSettings.refreshOptions) { "\($0)" }
                 LabeledPicker(title: "Dil sembolü", selection: $model.settings.languageSymbol, options: LanguageSymbol.allCases) { $0.title }
                 LabeledPicker(title: "Yazı tipi", selection: $model.settings.boldFont, options: [false, true]) { $0 ? "Kalın" : "Normal" }
                 LockScreenPreview()
@@ -176,7 +176,9 @@ struct SettingsView: View {
 
             BackupSection()
 
+            #if !SLOVO_EMBEDDED
             UpdateSection()
+            #endif
 
             // MARK: About
             Section {
@@ -212,7 +214,7 @@ struct SettingsView: View {
         return "\(voice.name) (\(Speaker.qualityTitle(voice))) · \(model.settings.rate.title)"
     }
 
-    private func minutesBinding(_ key: WritableKeyPath<AppSettings, Int>) -> Binding<Date> {
+    private func minutesBinding(_ key: WritableKeyPath<SlovoSettings, Int>) -> Binding<Date> {
         Binding(
             get: { Calendar.current.startOfDay(for: .now).addingTimeInterval(TimeInterval(model.settings[keyPath: key] * 60)) },
             set: { date in

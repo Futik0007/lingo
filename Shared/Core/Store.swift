@@ -22,9 +22,9 @@ enum Store {
 
     // MARK: Settings
 
-    static func settings() -> AppSettings { read(settingsURL) ?? AppSettings() }
+    static func settings() -> SlovoSettings { read(settingsURL) ?? SlovoSettings() }
 
-    static func saveSettings(_ settings: AppSettings) {
+    static func saveSettings(_ settings: SlovoSettings) {
         write(settings, to: settingsURL)
         WidgetCenter.shared.reloadAllTimelines()
     }

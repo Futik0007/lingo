@@ -21,7 +21,7 @@ struct WordWidgetConfig: WidgetConfigurationIntent {
     init() {}
 
     /// The app's settings with this widget's overrides applied.
-    func apply(to settings: AppSettings) -> AppSettings {
+    func apply(to settings: SlovoSettings) -> SlovoSettings {
         var s = settings
         switch appearance {
         case .app: break

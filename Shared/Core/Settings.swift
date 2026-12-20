@@ -64,7 +64,7 @@ enum SpeechPitch: String, CaseIterable, Codable, Sendable {
     }
 }
 
-struct AppSettings: Codable, Sendable, Equatable {
+struct SlovoSettings: Codable, Sendable, Equatable {
     // Learning
     var target: TargetLanguage = .ru
     var translation: TranslationLanguage = .tr

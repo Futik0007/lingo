@@ -10,7 +10,7 @@ import WidgetKit
 struct BackupFile: Codable {
     var version = 1
     var created: Date
-    var settings: AppSettings
+    var settings: SlovoSettings
     var state: LearningState
 }
 

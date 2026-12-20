@@ -6,13 +6,13 @@ struct CardModel: Sendable {
     let word: Word
     let example: Example?
     let extraExample: Example?
-    let settings: AppSettings
+    let settings: SlovoSettings
     let revealed: Bool
     let status: WordStatus?
     var listID: String? = nil
     var progress: WordProgress? = nil
 
-    init(word: Word, settings: AppSettings, revealed: Bool, status: WordStatus?, listID: String? = nil,
+    init(word: Word, settings: SlovoSettings, revealed: Bool, status: WordStatus?, listID: String? = nil,
          progress: WordProgress? = nil) {
         self.listID = listID
         self.progress = progress

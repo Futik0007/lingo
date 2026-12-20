@@ -50,7 +50,7 @@ enum ReminderScheduler {
     }
 
     /// Words the user asked to be reminded of first, then words still being learned, then recent ones.
-    static func wordPool(state: LearningState, settings: AppSettings) -> [Word] {
+    static func wordPool(state: LearningState, settings: SlovoSettings) -> [Word] {
         let db = ContentDB.shared
         var ids: [Int] = state.reminderWords
         ids += state.progress.filter { $0.value.status != .known }
@@ -64,7 +64,7 @@ enum ReminderScheduler {
             .filter { $0.lang == settings.target }
     }
 
-    static func fireDates(settings: AppSettings, now: Date) -> [Date] {
+    static func fireDates(settings: SlovoSettings, now: Date) -> [Date] {
         let perDay = max(1, min(settings.remindersPerDay, 12))
         let start = settings.reminderStartMinutes
         let end = max(settings.reminderEndMinutes, start + 30)
@@ -88,7 +88,7 @@ enum ReminderScheduler {
         return dates
     }
 
-    static func makeContent(word: Word, settings: AppSettings) -> UNMutableNotificationContent {
+    static func makeContent(word: Word, settings: SlovoSettings) -> UNMutableNotificationContent {
         let content = UNMutableNotificationContent()
         let lang = settings.shownTranslation
         let reading = word.translit.isEmpty ? "" : " (\(word.translit))"

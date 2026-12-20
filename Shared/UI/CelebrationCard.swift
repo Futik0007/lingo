@@ -8,9 +8,9 @@ struct CelebrationModel: Sendable {
     let isMilestone: Bool
     let kind: Celebration.Kind
     let gapDays: Double?
-    let settings: AppSettings
+    let settings: SlovoSettings
 
-    init(celebration: Celebration, word: Word, settings: AppSettings) {
+    init(celebration: Celebration, word: Word, settings: SlovoSettings) {
         self.word = word
         self.total = celebration.total
         self.kind = celebration.kind ?? .known

@@ -4,7 +4,7 @@ import WidgetKit
 @MainActor
 @Observable
 final class AppModel {
-    var settings: AppSettings {
+    var settings: SlovoSettings {
         didSet {
             guard settings != oldValue else { return }
             // Record which language and level the current quiz belongs to before the new settings are saved

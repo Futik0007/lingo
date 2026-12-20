@@ -90,7 +90,7 @@ struct PicksProvider: TimelineProvider {
 
 /// Applies the widget appearance setting (system / light / dark) and the card background.
 struct WidgetChrome<Content: View>: View {
-    let settings: AppSettings
+    let settings: SlovoSettings
     @ViewBuilder let content: Content
     @Environment(\.colorScheme) private var systemScheme
 
