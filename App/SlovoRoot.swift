@@ -78,13 +78,14 @@ enum SlovoLifecycle {
 }
 
 /// Handles reminder taps and their "I know it" / "Again" buttons.
+@MainActor
 final class SlovoNotifications: NSObject, UNUserNotificationCenterDelegate {
     static let shared = SlovoNotifications()
 
     /// The model of the Slovo screen, when it exists (a tap on a reminder opens that word).
-    @MainActor var model: AppModel?
+    var model: AppModel?
     /// Set by a host app: show Slovo (it may not be on screen).
-    @MainActor var present: (() -> Void)?
+    var present: (() -> Void)?
 
     nonisolated func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification,
                                             withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void) {
