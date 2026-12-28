@@ -43,6 +43,7 @@ enum SlovoLifecycle {
     /// At launch. `mayEndProcess` says whether the process may quit after background speech
     /// (a host that plays its own audio answers false while it does).
     static func launched(mayEndProcess: @escaping @MainActor () -> Bool = { true }) {
+        Backup.restoreAfterMove()
         UNUserNotificationCenter.current().delegate = SlovoNotifications.shared
         ReminderScheduler.registerCategories()
         // A widget speaker tap wakes the app in the background. Once suspended, iOS won't let it open the

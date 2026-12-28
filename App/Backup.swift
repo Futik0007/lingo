@@ -42,6 +42,8 @@ enum Backup {
 
     /// Writes the automatic copy (only when there is progress to keep).
     static func autoSave() {
+        // Never replace the copy that is still waiting to be brought over (see restoreAfterMove).
+        if Store.usesVault { guard case .data = Vault.read("moved") else { return } }
         let file = current()
         guard !file.state.progress.isEmpty || !file.state.history.isEmpty, let url = autoURL,
               let data = try? encode(file) else { return }
@@ -58,6 +60,24 @@ enum Backup {
         let file = try decoder.decode(BackupFile.self, from: data)
         guard file.version == 1 else { throw CocoaError(.fileReadCorruptFile) }
         return file
+    }
+
+    /// First launch after moving from the App Group to the shared keychain (Fuad Sign instead of AltStore): the old
+    /// container is out of reach, but the automatic copy in Documents came along. The widget may already have started
+    /// a fresh state, so the copy wins whenever it knows at least as many words.
+    static func restoreAfterMove() {
+        guard Store.usesVault, case .missing = Vault.read("moved") else { return }
+        if let url = autoURL, let data = try? Data(contentsOf: url) {
+            guard let file = try? read(data) else {
+                // Unreadable: keep it for a manual look, and go on.
+                try? data.write(to: url.deletingLastPathComponent().appendingPathComponent("Slovo-yedek-eski.json"))
+                Vault.write(Data("1".utf8), "moved")
+                return
+            }
+            if file.state.progress.count >= Store.state().progress.count { restore(file) }
+            guard Store.state().progress.count >= file.state.progress.count else { return } // not saved: try again next time
+        }
+        Vault.write(Data("1".utf8), "moved")
     }
 
     static func restore(_ file: BackupFile) {

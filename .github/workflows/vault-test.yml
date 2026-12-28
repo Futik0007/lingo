@@ -1,0 +1,53 @@
+name: Shared keychain test
+# Installed by Fuad Sign there is no App Group: progress lives in a shared keychain group (Shared/Core/Vault.swift) and
+# comes over from the automatic copy in Documents. This plays that through in the simulator.
+on:
+  workflow_dispatch:
+  push:
+    paths: ['Shared/Core/Vault.swift', 'Shared/Core/Store.swift', 'App/Backup.swift', '.github/workflows/vault-test.yml']
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for the simulator like Fuad Sign signs it
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_2*.app | grep -vi beta | sort -V | tail -1)"
+          brew install xcodegen >/dev/null
+          xcodegen generate
+          G="ABCDE12345.com.futik0007.shared"
+          for t in App/Slovo Widget/SlovoWidget; do
+            id=com.fuad.slovo; [ $t = App/Slovo ] || id=com.fuad.slovo.widget
+            printf '<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>keychain-access-groups</key><array><string>ABCDE12345.%s</string><string>%s</string></array></dict></plist>' $id $G > $t.entitlements
+            plutil -insert FSKeychainGroup -string "$G" "$(dirname $t)/Info.plist"
+          done
+          xcodebuild -project Slovo.xcodeproj -scheme Slovo -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= build > b.log 2>&1 || { grep -E "error:" b.log | head -20; exit 1; }
+      - name: Move over, restart, compare
+        run: |
+          D=$(xcrun simctl list devices available -j | python3 -c "import json,sys;print([d['udid'] for r in json.load(sys.stdin)['devices'].values() for d in r if d['name'].startswith('iPhone')][-1])")
+          xcrun simctl boot $D; xcrun simctl bootstatus $D -b >/dev/null
+          APP=$(ls -d build/Build/Products/Debug-iphonesimulator/Slovo.app)
+          xcrun simctl install $D $APP
+          DATA=$(xcrun simctl get_app_container $D com.fuad.slovo data)
+          mkdir -p $DATA/Documents
+          python3 - "$DATA/Documents/Slovo-yedek.json" <<'P'
+          import json, sys
+          prog = {str(i): {"status": "known" if i % 2 else "learning", "updated": 1798000000 + i} for i in range(1, 801)}
+          json.dump({"version": 1, "created": 1798000000, "settings": {}, "state": {"progress": prog, "quizBest": 17}}, open(sys.argv[1], "w"))
+          P
+          bg() { sleep 6; xcrun simctl launch $D com.apple.Preferences >/dev/null; sleep 4; }
+          xcrun simctl launch $D com.fuad.slovo; bg
+          rm "$DATA/Documents/Slovo-yedek.json"           # from here on only the keychain knows the words
+          xcrun simctl terminate $D com.fuad.slovo || true
+          xcrun simctl launch $D com.fuad.slovo; bg
+          python3 - "$DATA/Documents/Slovo-yedek.json" <<'P'
+          import json, sys
+          s = json.load(open(sys.argv[1]))["state"]; p = s["progress"]
+          p = p if isinstance(p, dict) else dict(zip(map(str, p[::2]), p[1::2]))
+          print(len(p), "words, best", s["quizBest"])
+          assert len(p) >= 800 and s["quizBest"] == 17 and p["7"]["status"] == "known"
+          P
+          echo "files that would mean the keychain was not used:"; find "$(dirname "$(dirname "$(dirname "$DATA")")")" -name learning.json | tee f.txt; test ! -s f.txt
+          echo OK
